@@ -1,0 +1,12 @@
+google-genai
+google-generativeai
+pillow
+requests
+torch
+diffusers
+transformers
+accelerate
+jupyterlab
+torchvision
+scikit-image
+matplotlib

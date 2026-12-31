@@ -1,20 +1,45 @@
-# Módulo V · Introducción a las redes neuronales artificiales
+# Módulo 5 · Redes neuronales: del perceptrón al perceptrón multicapa
 
-**Duración:** 5 horas
+Las redes neuronales se construyen aquí desde sus piezas más simples: el perceptrón, Adaline y la neurona logística, hasta el perceptrón multicapa entrenado con retropropagación. Casi todas las implementaciones se programan desde cero con NumPy, para que nada de lo que hacen las bibliotecas de los módulos siguientes resulte una caja negra.
 
-## Unidad de competencia
+## Objetivos de aprendizaje
 
-> Comprender los modelos de neurona artificial, conocer las diferentes funciones de activación y dominar el entrenamiento de redes neuronales densas.
->
-> — Plan de estudios oficial, CIC-IPN
+Al terminar este módulo, usted podrá:
 
-## Contenido temático
+- implementar una red densa desde cero, derivar su retropropagación y diagnosticar su entrenamiento.
+- implementar desde cero el perceptrón, Adaline y un perceptrón multicapa, explicar sus diferencias y evaluarlos con particiones y validación cruzada.
 
-1. Modelos de neurona artificial
-2. Funciones de activación
-3. Entrenamiento de redes neuronales densas
+## Ruta del módulo
 
-## Síntesis conceptual
+Los notebooks están pensados para estudiarse en orden; cada uno termina con un enlace al siguiente.
+
+| # | Notebook | Contenido |
+|:---:|---|---|
+| 01 | [Algoritmo de aprendizaje del perceptrón](01_perceptron_compuertas_logicas.ipynb) | Neurona de McCulloch-Pitts y compuertas lógicas |
+| 02 | [Perceptrón simple: OR y XOR con ruido](02_perceptron_or_y_xor.ipynb) | El límite de la separabilidad lineal |
+| 03 | [Perceptrón aplicado a la detección de sobrepeso](03_perceptron_sobrepeso.ipynb) | Datos de peso y estatura |
+| 04 | [Particiones de entrenamiento y prueba](04_particiones_de_entrenamiento.ipynb) | Variabilidad entre particiones |
+| 05 | [Adaline: descenso de gradiente estocástico y por lotes](05_adaline_sgd_y_bgd.ipynb) | SGD frente a BGD |
+| 06 | [Clasificación lineal con descenso de gradiente estocástico](06_sgd_clasificacion.ipynb) | Clasificador implementado como clase |
+| 07 | [Neurona logística para clasificación](07_neurona_logistica.ipynb) | Detección de diabetes |
+| 08 | [Perceptrón multicapa desde cero](08_perceptron_multicapa_desde_cero.ipynb) | Retropropagación, verificación del gradiente y tasa de aprendizaje |
+| 09 | [Red neuronal multicapa](09_red_neuronal_multicapa.ipynb) | XOR, círculos, lunas y grupos |
+| 10 | [Retropropagación en un perceptrón multicapa configurable](10_retropropagacion_configurable.ipynb) | Número arbitrario de capas y neuronas |
+| 11 | [Perceptrón multicapa en dos dimensiones](11_mlp_clasificacion_binaria_2d.ipynb) | Fronteras de decisión |
+| 12 | [Perceptrón multicapa sobre Iris con validación cruzada](12_mlp_iris_y_validacion.ipynb) | *Leave-one-out* y *leave-k-out* |
+| 13 | [Red de funciones de base radial](13_red_de_base_radial.ipynb) | Centros con K-means y salida por mínimos cuadrados |
+| 14 | [Regresión con una red neuronal en Keras](14_regresion_con_keras.ipynb) | Rendimiento de combustible (*Auto MPG*) |
+
+En `scripts/` hay versiones en forma de *script* del perceptrón y del perceptrón multicapa, incluida una en Keras. Los datos están en `datos/`.
+
+### Reportes
+
+| Reporte | Contenido |
+|---|---|
+| [Algoritmo del perceptrón](reportes/01_algoritmo_del_perceptron.pdf) | Modelo de McCulloch-Pitts y regla de aprendizaje |
+| [Métricas de aprendizaje profundo](reportes/02_metricas_de_aprendizaje_profundo.pdf) | Métricas de clasificación y su interpretación |
+
+## Conceptos clave
 
 ### Neurona artificial
 
@@ -41,17 +66,24 @@ El perceptrón de Rosenblatt (1958) usa una función escalón y solo separa clas
 
 Una pasada completa por los datos de entrenamiento es una **época**.
 
-## Prácticas resueltas
+### Del perceptrón a Adaline
 
-Los contenidos de este módulo se aplican en las prácticas de los módulos VI y IX.
+La **regla del perceptrón** (Rosenblatt, 1958) corrige los pesos solo cuando la predicción binaria es incorrecta: $\mathbf{w} \leftarrow \mathbf{w} + \eta(y - \hat y)\mathbf{x}$. Converge en un número finito de pasos si las clases son linealmente separables (teorema de convergencia), y no converge en caso contrario: por eso falla en XOR.
 
-## Material complementario
+**Adaline** (Widrow y Hoff, 1960) minimiza el error cuadrático de la salida **lineal**, antes de la función escalón: $J(\mathbf{w}) = \frac{1}{2}\sum_i (y_i - \mathbf{w}^\top\mathbf{x}_i)^2$. Al ser una función diferenciable y convexa, permite el descenso de gradiente:
 
-| Notebook | Contenido |
-|---|---|
-| [Perceptrón multicapa desde cero](complementario_perceptron_multicapa_desde_cero.ipynb) | Funciones de activación y sus derivadas; limitación del perceptrón en XOR; implementación en NumPy de la propagación hacia adelante, la retropropagación y el descenso de gradiente por mini-lotes; verificación numérica del gradiente; clasificación no lineal (*two moons*); comparación con scikit-learn; efecto de la tasa de aprendizaje |
+- **Por lotes (BGD):** actualiza con el gradiente de todo el conjunto; avanza con suavidad, pero cada paso es costoso.
+- **Estocástico (SGD):** actualiza con un ejemplo a la vez; es ruidoso, pero mucho más rápido por época y puede escapar de mesetas.
 
-Los notebooks complementarios no forman parte de las entregas del Diplomado. Cubren contenidos del plan de estudios oficial que no tienen práctica resuelta en este repositorio. Se publican **con sus salidas**, de modo que pueden leerse en GitHub sin ejecutarlos, y solo usan datos incluidos en las bibliotecas o generados en el propio notebook.
+La **neurona logística** sustituye la salida lineal por la sigmoide y el error cuadrático por la entropía cruzada, con lo que su salida se interpreta como probabilidad.
+
+### Perceptrón multicapa
+
+Las capas ocultas con activaciones no lineales permiten fronteras de decisión no lineales. La **retropropagación** calcula los gradientes capa por capa con la regla de la cadena: el término de error de la capa $l$ es $\delta^{(l)} = (W^{(l+1)\top}\delta^{(l+1)}) \odot \sigma'(z^{(l)})$.
+
+### Redes de base radial
+
+Una red de base radial tiene una capa oculta de funciones gaussianas $\phi_j(\mathbf{x}) = \exp(-\lVert\mathbf{x} - \mathbf{c}_j\rVert^2 / 2\sigma^2)$ y una salida lineal. Los centros $\mathbf{c}_j$ se obtienen con K-means y los pesos de salida, por mínimos cuadrados, sin retropropagación.
 
 ## Ejecución
 
@@ -64,6 +96,53 @@ pip install -r modulos/05_redes_neuronales/requirements.txt
 - Con activaciones sigmoides en redes profundas, el gradiente tiende a desvanecerse; por eso en capas ocultas se prefiere ReLU.
 - La inicialización de pesos (Glorot, He) y la normalización de las entradas influyen mucho en la convergencia.
 
+## Autoevaluación
+
+<details><summary>1. ¿Por qué se necesitan activaciones no lineales en las capas ocultas?</summary>
+
+Porque una composición de transformaciones lineales es lineal: sin no linealidades, una red de muchas capas equivale a una sola capa lineal.
+</details>
+
+<details><summary>2. ¿Para qué sirve la verificación numérica del gradiente?</summary>
+
+Para comprobar que la retropropagación está bien implementada, comparándola con una aproximación por diferencias finitas. Un error relativo pequeño (menor que $10^{-6}$) indica que es correcta.
+</details>
+
+<details><summary>3. ¿Qué ocurre con una tasa de aprendizaje demasiado alta?</summary>
+
+La pérdida oscila o diverge, porque cada actualización sobrepasa el mínimo.
+</details>
+
+<details><summary>4. ¿Por qué la salida sigmoide se combina con la entropía cruzada?</summary>
+
+Porque su gradiente respecto a la preactivación se simplifica a $\hat y - y$, lo que evita la saturación del gradiente que produciría el error cuadrático.
+</details>
+
+<details><summary>5. ¿Cuál es la diferencia esencial entre la regla del perceptrón y la de Adaline?</summary>
+
+El perceptrón actualiza con el error de la salida **binaria** (después del escalón) y solo cuando se equivoca. Adaline actualiza con el error de la salida **continua** (antes del escalón), lo que define una función de costo diferenciable y permite usar descenso de gradiente incluso cuando las clases no son separables.
+</details>
+
+<details><summary>6. ¿Por qué un perceptrón simple no puede resolver XOR?</summary>
+
+Porque su frontera de decisión es un hiperplano. Los puntos de XOR no pueden separarse con una sola recta: (0,1) y (1,0) quedan en diagonales opuestas respecto a (0,0) y (1,1).
+</details>
+
+<details><summary>7. ¿Cuándo conviene SGD y cuándo BGD?</summary>
+
+BGD es adecuado para conjuntos pequeños, donde el gradiente exacto es barato y la convergencia es suave. SGD, o su variante por mini-lotes, se prefiere con conjuntos grandes, porque cada actualización es barata y el ruido ayuda a escapar de mesetas y mínimos poco profundos.
+</details>
+
+<details><summary>8. ¿Qué ventaja tiene la validación leave-one-out y cuál es su costo?</summary>
+
+Usa casi todos los datos para entrenar en cada iteración, por lo que su estimación del error tiene poco sesgo; es útil con conjuntos pequeños como Iris. Su costo es entrenar $n$ modelos, y su estimación puede tener varianza alta.
+</details>
+
+<details><summary>9. ¿Por qué una red de base radial no necesita retropropagación?</summary>
+
+Porque separa el entrenamiento en dos etapas: los centros se fijan de forma no supervisada (K-means) y, con ellos fijos, la salida es lineal en los pesos, por lo que estos se obtienen resolviendo un problema de mínimos cuadrados.
+</details>
+
 ## Referencias
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*. MIT Press. https://www.deeplearningbook.org/
@@ -71,3 +150,10 @@ pip install -r modulos/05_redes_neuronales/requirements.txt
 - Hornik, K. (1991). Approximation capabilities of multilayer feedforward networks. *Neural Networks, 4*(2), 251–257.
 - Rosenblatt, F. (1958). The perceptron: A probabilistic model for information storage and organization in the brain. *Psychological Review, 65*(6), 386–408.
 - Rumelhart, D. E., Hinton, G. E., & Williams, R. J. (1986). Learning representations by back-propagating errors. *Nature, 323*, 533–536.
+- Widrow, B., & Hoff, M. E. (1960). Adaptive switching circuits. *IRE WESCON Convention Record, 4*, 96–104.
+- Haykin, S. (2009). *Neural Networks and Learning Machines* (3.ª ed.). Pearson.
+- Broomhead, D. S., & Lowe, D. (1988). Multivariable functional interpolation and adaptive networks. *Complex Systems, 2*, 321–355.
+
+---
+
+[← Módulo 4](../04_aprendizaje_de_maquina/README.md) · [Índice del curso](../../README.md) · [Módulo 6 →](../06_redes_convolucionales_y_vision/README.md)

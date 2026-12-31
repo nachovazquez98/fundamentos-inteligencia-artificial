@@ -1,0 +1,15 @@
+numpy
+matplotlib
+pandas
+tensorflow
+keras-nlp
+tensorflow-datasets
+tokenizers
+sentencepiece
+transformers
+jupyterlab
+torch
+datasets
+soundfile
+scikit-image
+scikit-learn

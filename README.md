@@ -1,104 +1,81 @@
 # Inteligencia Artificial Aplicada en Python
 
-**Prácticas resueltas y guías de estudio del Diplomado en Inteligencia Artificial del Centro de Investigación en Computación (CIC) del Instituto Politécnico Nacional, edición 2025.**
+**Un curso práctico y abierto, en español, que recorre la inteligencia artificial desde Python y las matemáticas básicas hasta los modelos de lenguaje, la visión por computadora y los modelos generativos.**
 
-Este repositorio organiza, conforme al plan de estudios oficial del Diplomado, las prácticas, tareas y el proyecto final desarrollados por el autor como participante. Cada módulo incluye una guía de estudio con la unidad de competencia, el contenido temático, una síntesis conceptual, las prácticas resueltas y referencias bibliográficas.
+El curso está organizado en 14 módulos y un proyecto integrador. Cada módulo tiene:
 
-> **Sobre la autoría.** El plan de estudios, las presentaciones, los apuntes, los enunciados de las prácticas y los notebooks de clase pertenecen al Diplomado y a sus instructores, y **no se reproducen** aquí. La aportación del autor comprende las soluciones a las prácticas y tareas, el proyecto final y las síntesis de estudio. El detalle del material y de su autoría está en [CREDITOS.md](CREDITOS.md).
+- **una guía** con objetivos, ruta de estudio, conceptos clave, autoevaluación y referencias;
+- **una serie de notebooks** en orden de estudio, cada uno con su objetivo, sus datos y enlaces al notebook anterior y al siguiente.
 
-**Autor de las soluciones:** Ignacio David Vázquez Pérez  
-**Titulares del Diplomado:** M. en C. Tania Gisela Alcántara Medina, M. en C. Fernando Javier Aguilar Canto y M. en C. José Alberto Torres León
+Antes de empezar, conviene leer la [**guía de estudio**](GUIA_DE_ESTUDIO.md), que indica los requisitos previos, el orden recomendado y el tiempo estimado.
+
+**Autor:** Ignacio David Vázquez Pérez
 
 ---
 
-## Plan de estudios
+## Ruta del curso
 
-Duración total: 140 horas. Estructura tomada del [plan de estudios oficial del CIC-IPN](https://capacitacion.cic.ipn.mx/sysudep/Archivos/temarios/diplomado_en_inteligencia_artificial_(modalidad_hibrida)_(140_hrs).pdf).
-
-| Módulo | Título | Horas | Prácticas resueltas | Material complementario |
-|:---:|---|:---:|:---:|:---:|
-| I | [Temas de Python](modulos/01_python/) | 10 | 2 | — |
-| II | [Temas esenciales de matemáticas](modulos/02_matematicas/) | 10 | 1 | — |
-| III | [Introducción a la inteligencia artificial](modulos/03_introduccion_ia/) | 5 | — | — |
-| IV | [Aprendizaje de máquina](modulos/04_aprendizaje_de_maquina/) | 10 | 0 | 1 |
-| V | [Introducción a las redes neuronales artificiales](modulos/05_redes_neuronales/) | 5 | 0 | 1 |
-| VI | [Redes neuronales convolucionales](modulos/06_redes_convolucionales/) | 20 | 1 | — |
-| VII | [Aprendizaje por refuerzo](modulos/07_aprendizaje_por_refuerzo/) | 10 | 2 | — |
-| VIII | [Introducción al procesamiento de lenguaje natural](modulos/08_procesamiento_lenguaje_natural/) | 10 | 2 | — |
-| IX | [Redes neuronales recurrentes](modulos/09_redes_recurrentes/) | 20 | 4 | — |
-| X | [Transformadores](modulos/10_transformadores/) | 20 | 0 | 1 |
-| XI | [Grandes modelos de lenguaje](modulos/11_grandes_modelos_de_lenguaje/) | 10 | 2 | — |
-| XII | [Arquitecturas multimodales](modulos/12_arquitecturas_multimodales/) | 10 | 2 | — |
-| — | [Proyecto final: co-piloto jurídico con RAG](proyectos/copiloto_juridico_rag/) | — | 1 | — |
-
-Las **prácticas resueltas** son las entregas del autor en el Diplomado. El **material complementario** cubre contenidos del plan sin práctica resuelta, no forma parte de esas entregas y se identifica como tal en cada notebook. Todos los módulos cuentan con su guía de estudio, y los pendientes se registran en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).
-
-### Secuencia de estudio sugerida
+| Módulo | Tema | Notebooks | Horas estimadas |
+|:---:|---|:---:|:---:|
+| 1 | [Fundamentos de Python](modulos/01_fundamentos_de_python/) | 3 | 6 |
+| 2 | [Matemáticas para la inteligencia artificial](modulos/02_matematicas_para_ia/) | 2 | 8 |
+| 3 | [Introducción a la IA: agentes y búsqueda](modulos/03_introduccion_ia_agentes_y_busqueda/) | 1 | 5 |
+| 4 | [Aprendizaje de máquina](modulos/04_aprendizaje_de_maquina/) | 6 | 12 |
+| 5 | [Redes neuronales: del perceptrón al perceptrón multicapa](modulos/05_redes_neuronales/) | 14 | 16 |
+| 6 | [Redes convolucionales y visión por computadora](modulos/06_redes_convolucionales_y_vision/) | 9 | 16 |
+| 7 | [Aprendizaje por refuerzo](modulos/07_aprendizaje_por_refuerzo/) | 2 | 8 |
+| 8 | [Procesamiento de lenguaje natural](modulos/08_procesamiento_de_lenguaje_natural/) | 3 | 8 |
+| 9 | [Redes neuronales recurrentes](modulos/09_redes_recurrentes/) | 5 | 12 |
+| 10 | [Transformers](modulos/10_transformers/) | 2 | 10 |
+| 11 | [Grandes modelos de lenguaje](modulos/11_grandes_modelos_de_lenguaje/) | 3 | 8 |
+| 12 | [Modelos multimodales y generativos](modulos/12_modelos_multimodales_y_generativos/) | 3 | 8 |
+| 13 | [Algoritmos evolutivos y optimización](modulos/13_algoritmos_evolutivos/) | 7 | 10 |
+| 14 | [Analítica de datos](modulos/14_analitica_de_datos/) | 1 | 6 |
+| — | [Proyecto integrador: co-piloto jurídico con RAG](proyectos/copiloto_juridico_rag/) | 1 | 10 |
+| | **Total** | **62** | **≈ 143** |
 
 ```mermaid
 flowchart LR
-    I[I Python] --> II[II Matemáticas]
-    II --> III[III Introducción a la IA]
-    III --> IV[IV Aprendizaje de máquina]
-    IV --> V[V Redes neuronales]
-    IV --> VII[VII Aprendizaje por refuerzo]
-    V --> VI[VI Redes convolucionales]
-    V --> VIII[VIII PLN]
-    VIII --> IX[IX Redes recurrentes]
-    IX --> X[X Transformadores]
-    X --> XI[XI Grandes modelos de lenguaje]
-    X --> XII[XII Arquitecturas multimodales]
-    VI --> VII
-    VI --> XII
+    M1[1 Python] --> M2[2 Matemáticas] --> M3[3 Agentes y búsqueda] --> M4[4 Aprendizaje de máquina]
+    M4 --> M5[5 Redes neuronales] --> M6[6 Visión]
+    M5 --> M8[8 Lenguaje natural] --> M9[9 Recurrentes] --> M10[10 Transformers]
+    M10 --> M11[11 LLMs] --> P[Proyecto integrador]
+    M10 --> M12[12 Multimodales]
+    M6 --> M7[7 Refuerzo]
+    M6 --> M12
+    M3 --> M7
+    M2 --> M13[13 Evolutivos]
+    M4 --> M14[14 Analítica de datos]
 ```
 
-### Acreditación oficial
+## Proyecto integrador
 
-Según el plan de estudios, cada módulo se acredita con 60 % de prácticas y 40 % de examen, con asistencia mínima del 80 %. El diploma requiere una calificación mínima de ocho en cada módulo y una evaluación satisfactoria del trabajo final ante jurado.
-
-## Proyecto final
-
-[**Co-piloto jurídico híbrido**](proyectos/copiloto_juridico_rag/): un sistema de generación aumentada por recuperación (RAG) que indexa sentencias públicas del Supremo Tribunal de Justicia del Estado de Jalisco, recupera el precedente más similar a una consulta y genera un análisis estructurado con un modelo de lenguaje ejecutado localmente. Integra contenidos de los módulos VIII, X y XI.
-
-## Estructura del repositorio
-
-```
-inteligencia-artificial-aplicada/
-├── modulos/
-│   └── NN_modulo/
-│       ├── README.md          guía de estudio del módulo
-│       ├── requirements.txt   dependencias del módulo
-│       ├── NN_*.ipynb         prácticas resueltas
-│       └── complementario_*.ipynb  material complementario
-├── proyectos/                 proyecto final
-├── datos/FUENTES.md           origen, licencia y descarga de cada conjunto de datos
-├── GLOSARIO.md                términos técnicos
-├── HOJA_DE_RUTA.md            estado del material y pendientes
-└── CREDITOS.md                inventario del material y autoría
-```
+[**Co-piloto jurídico híbrido**](proyectos/copiloto_juridico_rag/): un sistema de generación aumentada por recuperación (RAG) que indexa sentencias públicas, recupera el precedente más similar a una consulta y genera un análisis estructurado con un modelo de lenguaje ejecutado localmente. Integra los módulos 8, 10 y 11.
 
 ## Uso
 
 ### Google Colab
 
-Los notebooks pueden abrirse en [Google Colab](https://colab.research.google.com/) desde *Archivo → Abrir cuaderno → GitHub*. Para los módulos VI, VII, IX y XII se recomienda activar un entorno con GPU.
+Los notebooks pueden abrirse en [Google Colab](https://colab.research.google.com/) desde *Archivo → Abrir cuaderno → GitHub*. Para los módulos 6, 7, 9, 10, 11 y 12 se recomienda activar un entorno con GPU.
 
 ### Ejecución local
 
-Cada módulo declara sus dependencias por separado para no instalar simultáneamente TensorFlow y PyTorch.
+Cada módulo declara sus dependencias por separado, para no instalar todo a la vez.
 
 ```bash
 git clone https://github.com/nachovazquez98/inteligencia-artificial-aplicada.git
 cd inteligencia-artificial-aplicada
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r modulos/01_python/requirements.txt
+pip install -r modulos/01_fundamentos_de_python/requirements.txt
 jupyter lab
 ```
 
-### Credenciales de API (módulos XI y XII)
+Probado con Python 3.12. Los notebooks que usan modelos preentrenados los descargan la primera vez en `datos/descargas/`, una carpeta que no se versiona.
 
-Algunas prácticas usan la API de Google Gemini. La llave se obtiene en [Google AI Studio](https://aistudio.google.com/apikey) y se lee desde una variable de entorno; **nunca debe escribirse en el código**.
+### Credenciales de API
+
+Algunos notebooks de los módulos 11 y 12 usan la API de Google Gemini. La llave se obtiene en [Google AI Studio](https://aistudio.google.com/apikey) y se lee desde una variable de entorno; **nunca debe escribirse en el código**.
 
 ```bash
 export GOOGLE_API_KEY="..."          # Linux / macOS
@@ -113,16 +90,34 @@ from google.colab import userdata
 os.environ["GOOGLE_API_KEY"] = userdata.get("GOOGLE_API_KEY")
 ```
 
-### Datos
+## Estructura del repositorio
 
-Los conjuntos de datos no se incluyen en el repositorio por su tamaño y sus licencias. Los notebooks los descargan automáticamente o [datos/FUENTES.md](datos/FUENTES.md) indica cómo obtenerlos.
+```
+inteligencia-artificial-aplicada/
+├── GUIA_DE_ESTUDIO.md       por dónde empezar, rutas y calendario
+├── modulos/
+│   └── NN_tema/
+│       ├── README.md        guía del módulo: objetivos, ruta, conceptos y autoevaluación
+│       ├── NN_*.ipynb       notebooks en orden de estudio
+│       ├── requirements.txt dependencias del módulo
+│       └── datos/ reportes/ scripts/   (cuando aplica)
+├── proyectos/               proyecto integrador
+├── datos/FUENTES.md         origen, licencia y descarga de cada conjunto de datos
+├── GLOSARIO.md              términos técnicos
+├── HOJA_DE_RUTA.md          mejoras previstas
+└── CREDITOS.md              autoría, fuentes y agradecimientos
+```
+
+## Sobre este material
+
+La organización del curso toma como referencia el plan de estudios del Diplomado en Inteligencia Artificial del CIC-IPN, sin seguirlo al pie de la letra. Reúne trabajo propio realizado en distintos cursos y material escrito para completar el recorrido. La procedencia de cada notebook, así como la autoría del material de terceros en que se apoya, se detalla en [CREDITOS.md](CREDITOS.md).
 
 ## Contribuciones
 
-Se aceptan correcciones mediante *issues* o *pull requests*. Las condiciones para el material nuevo están en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).
+Se aceptan correcciones mediante *issues* o *pull requests*. Las mejoras previstas están en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).
 
 ## Licencia y cita
 
-El código se distribuye bajo licencia MIT y los textos propios bajo CC BY 4.0 ([LICENSE](LICENSE)). Estas licencias no se extienden al material del Diplomado referido en [CREDITOS.md](CREDITOS.md).
+El código se distribuye bajo licencia MIT y los textos propios bajo CC BY 4.0 ([LICENSE](LICENSE)). Estas licencias no se extienden al material de terceros referido en [CREDITOS.md](CREDITOS.md).
 
-> Vázquez Pérez, I. D. (2026). *Inteligencia Artificial Aplicada en Python: prácticas resueltas del Diplomado en Inteligencia Artificial del CIC-IPN* [Repositorio de software]. GitHub. https://github.com/nachovazquez98/inteligencia-artificial-aplicada
+> Vázquez Pérez, I. D. (2026). *Inteligencia Artificial Aplicada en Python* [Curso abierto]. GitHub. https://github.com/nachovazquez98/inteligencia-artificial-aplicada

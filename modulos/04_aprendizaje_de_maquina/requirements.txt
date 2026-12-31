@@ -5,3 +5,9 @@ seaborn
 scikit-learn
 scipy
 jupyterlab
+cvxopt
+shap
+joblib
+scikit-plot
+pipelinehelper
+tensorflow

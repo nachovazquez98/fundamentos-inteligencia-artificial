@@ -5,12 +5,10 @@ Este repositorio usa dos licencias:
    Atribución 4.0 Internacional (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/deed.es
 
-Estas licencias cubren únicamente la aportación propia del autor. No se
-extienden al material del Diplomado en Inteligencia Artificial del CIC-IPN
-(plan de estudios, presentaciones, apuntes, enunciados y notebooks de clase),
-cuya autoría corresponde a la institución y a sus instructores; los fragmentos
-del plan de estudios citados en las guías se reproducen con fines académicos
-y con su fuente (ver CREDITOS.md).
+Estas licencias cubren únicamente la aportación propia del autor. No se extienden
+al material de terceros (presentaciones, apuntes, enunciados, tutoriales, modelos
+preentrenados y conjuntos de datos) citado en CREDITOS.md, que conserva los
+términos de sus autores.
 
 Los datos que usan los notebooks conservan los términos de uso de sus fuentes
 originales (ver datos/FUENTES.md).

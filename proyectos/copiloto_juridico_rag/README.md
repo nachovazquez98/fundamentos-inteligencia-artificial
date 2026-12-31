@@ -1,10 +1,8 @@
-# Proyecto final · Co-piloto jurídico híbrido
+# Proyecto integrador · Co-piloto jurídico híbrido
 
 **Análisis de precedentes legales mediante RAG y LLMs locales**
 
-Proyecto final del Diplomado en Inteligencia Artificial (CIC-IPN, 2025), elaborado por Ignacio David Vázquez Pérez y presentado conforme a los lineamientos del *Reporte final del participante*.
-
-**Resumen.** El sistema recibe la descripción de un caso (por ejemplo, "robo calificado con violencia"), recupera entre las sentencias públicas del Supremo Tribunal de Justicia del Estado de Jalisco la más similar y genera un análisis estructurado con un modelo de lenguaje ejecutado localmente. Integra contenidos de los módulos VIII (preprocesamiento de texto), X (*embeddings* y Transformers) y XI (LLMs y RAG).
+**Resumen.** El sistema recibe la descripción de un caso (por ejemplo, "robo calificado con violencia"), recupera entre las sentencias públicas del Supremo Tribunal de Justicia del Estado de Jalisco la más similar y genera un análisis estructurado con un modelo de lenguaje ejecutado localmente. Integra contenidos de los módulos 8 (preprocesamiento de texto), 10 (*embeddings* y Transformers) y 11 (LLMs y RAG).
 
 ## Arquitectura
 
@@ -53,4 +51,8 @@ python -m spacy download es_core_news_sm
 
 ## Autoría
 
-Diseño, implementación y documentación: Ignacio David Vázquez Pérez. Los lineamientos del proyecto corresponden al Diplomado; véase [CREDITOS.md](../../CREDITOS.md).
+Diseño, implementación y documentación: Ignacio David Vázquez Pérez. Véase [CREDITOS.md](../../CREDITOS.md).
+
+---
+
+[← Módulo 14](../../modulos/14_analitica_de_datos/README.md) · [Índice del curso](../../README.md)

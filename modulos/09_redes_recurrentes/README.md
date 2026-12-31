@@ -1,23 +1,26 @@
-# Módulo IX · Redes neuronales recurrentes
+# Módulo 9 · Redes neuronales recurrentes
 
-**Duración:** 20 horas
+Las redes recurrentes procesan secuencias manteniendo una memoria de lo que ya vieron. El módulo compara las redes de Elman, LSTM y GRU, y las aplica a modelos de lenguaje, a series de tiempo financieras y a la traducción automática con atención, el puente hacia los Transformers.
 
-## Unidad de competencia
+## Objetivos de aprendizaje
 
-> Comprender conceptos básicos del modelo de red neuronal recurrente, incluyendo a las redes de Elman y Jordan, dominar las redes LSTM y GRU, aplicar modelos de lenguaje, estudiar redes recurrentes con atención y utilizar estas técnicas en aplicaciones como la clasificación de texto y la traducción automática.
->
-> — Plan de estudios oficial, CIC-IPN
+Al terminar este módulo, usted podrá:
 
-## Contenido temático
+- explicar el gradiente que se desvanece, comparar Elman, LSTM y GRU, y aplicar redes recurrentes a series de tiempo, lenguaje y traducción.
 
-1. Redes de Elman y Jordan
-2. LSTM
-3. GRU
-4. Modelos de lenguaje
-5. Redes recurrentes con atención
-6. Aplicaciones: clasificación de texto y traducción automática
+## Ruta del módulo
 
-## Síntesis conceptual
+Los notebooks están pensados para estudiarse en orden; cada uno termina con un enlace al siguiente.
+
+| # | Notebook | Contenido |
+|:---:|---|---|
+| 01 | [Elman, LSTM y GRU](01_elman_lstm_gru_y_modelos_de_lenguaje.ipynb) | Memoria, modelo de lenguaje y clasificación de texto |
+| 02 | [Red LSTM en PyTorch para series de precios](02_lstm_pytorch_acciones.ipynb) | Pronóstico de precios |
+| 03 | [LSTM frente a ARIMA mediante *backtesting*](03_lstm_vs_arima_backtesting.ipynb) | Precisión frente a rentabilidad |
+| 04 | [*Pipeline* LSTM para la Bolsa Mexicana de Valores](04_pipeline_lstm_bmv.ipynb) | Optuna y persistencia de artefactos |
+| 05 | [Traducción automática con LSTM y atención](05_traduccion_lstm_con_atencion.ipynb) | Codificador-decodificador y BLEU |
+
+## Conceptos clave
 
 ### Red recurrente simple
 
@@ -33,22 +36,11 @@ La **LSTM** (Hochreiter y Schmidhuber, 1997) agrega una celda de memoria $c_t$ r
 
 ### Codificador-decodificador y atención
 
-En traducción automática, un codificador recurrente resume la oración de origen y un decodificador genera la de destino token por token. Comprimir toda la oración en un solo vector limita el desempeño en oraciones largas. El **mecanismo de atención** (Bahdanau *et al.*, 2015) calcula en cada paso una combinación ponderada de todos los estados del codificador, con pesos que indican qué palabras de origen son relevantes. Esta idea conduce al Transformer (Módulo X).
+En traducción automática, un codificador recurrente resume la oración de origen y un decodificador genera la de destino token por token. Comprimir toda la oración en un solo vector limita el desempeño en oraciones largas. El **mecanismo de atención** (Bahdanau *et al.*, 2015) calcula en cada paso una combinación ponderada de todos los estados del codificador, con pesos que indican qué palabras de origen son relevantes. Esta idea conduce al Transformer (Módulo 10).
 
 ### Series de tiempo financieras
 
-Las mismas arquitecturas se aplican al pronóstico de series de precios con ventanas deslizantes. En este dominio, minimizar el error de pronóstico no equivale a maximizar la rentabilidad: la práctica 02 lo muestra con una comparación contra ARIMA mediante *backtesting*.
-
-## Prácticas resueltas
-
-| # | Notebook | Contenido |
-|:---:|---|---|
-| 01 | [Red LSTM en PyTorch para series de precios](01_rnn_lstm_pytorch_acciones.ipynb) | Implementación de una LSTM en PyTorch con pérdida MSLE y pronóstico de precios |
-| 02 | [Comparación de LSTM y ARIMA mediante *backtesting*](02_lstm_vs_arima_backtesting.ipynb) | Ingeniería de variables, optimización con Optuna, evaluación por error y por rentabilidad de estrategias |
-| 03 | [*Pipeline* LSTM para la Bolsa Mexicana de Valores](03_pipeline_lstm_bmv.ipynb) | Emisoras del S&P/BMV IPC, validación temporal, tabla de recomendaciones y persistencia de artefactos |
-| 04 | [Traducción automática inglés–español con LSTM y atención](04_traduccion_lstm_con_atencion.ipynb) | Codificador-decodificador con atención, inferencia paso a paso y evaluación BLEU |
-
-Las prácticas 02 y 03 son extensiones propias de la tarea del módulo.
+Las mismas arquitecturas se aplican al pronóstico de series de precios con ventanas deslizantes. En este dominio, minimizar el error de pronóstico no equivale a maximizar la rentabilidad: el notebook 03 lo muestra con una comparación contra ARIMA mediante *backtesting*.
 
 ## Ejecución
 
@@ -56,7 +48,7 @@ Las prácticas 02 y 03 son extensiones propias de la tarea del módulo.
 pip install -r modulos/09_redes_recurrentes/requirements.txt
 ```
 
-Las prácticas 01 a 03 usan PyTorch y la 04 usa TensorFlow/Keras. Se recomienda GPU.
+Los notebooks 01 a 04 usan PyTorch y el 05 usa TensorFlow/Keras. Se recomienda GPU.
 
 ## Consideraciones metodológicas
 
@@ -64,6 +56,28 @@ Las prácticas 01 a 03 usan PyTorch y la 04 usa TensorFlow/Keras. Se recomienda 
 - Los escaladores se ajustan solo con el periodo de entrenamiento para no introducir información futura.
 - Un error bajo puede deberse a que el modelo repite el último valor observado; conviene compararlo siempre contra un modelo ingenuo.
 - **Aviso.** Las prácticas financieras tienen fines exclusivamente académicos y no son recomendaciones de inversión.
+
+## Autoevaluación
+
+<details><summary>1. ¿Por qué las redes de Elman olvidan en secuencias largas?</summary>
+
+Porque el gradiente se multiplica en cada paso por la jacobiana de la recurrencia; si su norma es menor que 1, decae exponencialmente con la distancia temporal.
+</details>
+
+<details><summary>2. ¿Cómo resuelve la LSTM ese problema?</summary>
+
+Con una celda de memoria actualizada de forma aditiva y regulada por compuertas, que permite que el gradiente se conserve durante muchos pasos.
+</details>
+
+<details><summary>3. ¿Qué aporta la atención a un traductor codificador-decodificador?</summary>
+
+Permite que el decodificador consulte en cada paso todos los estados del codificador, en lugar de depender de un único vector que resume la oración completa.
+</details>
+
+<details><summary>4. ¿Por qué en series de tiempo la partición debe ser cronológica?</summary>
+
+Porque una partición aleatoria permite que el modelo vea datos futuros durante el entrenamiento, lo que infla artificialmente su desempeño.
+</details>
 
 ## Referencias
 
@@ -74,3 +88,7 @@ Las prácticas 01 a 03 usan PyTorch y la 04 usa TensorFlow/Keras. Se recomienda 
 - Papineni, K., Roukos, S., Ward, T., & Zhu, W.-J. (2002). BLEU: A method for automatic evaluation of machine translation. *ACL*, 311–318.
 - Akiba, T., Sano, S., Yanase, T., Ohta, T., & Koyama, M. (2019). Optuna: A next-generation hyperparameter optimization framework. *KDD*, 2623–2631.
 - Olah, C. (2015). *Understanding LSTM networks*. https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+
+---
+
+[← Módulo 8](../08_procesamiento_de_lenguaje_natural/README.md) · [Índice del curso](../../README.md) · [Módulo 10 →](../10_transformers/README.md)

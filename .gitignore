@@ -26,3 +26,7 @@ model_artifacts/
 
 # Descargas en tiempo de ejecución de los notebooks complementarios
 datos/descargas/
+
+# Datos pequeños y reportes incluidos en los módulos
+!modulos/*/datos/*.csv
+!modulos/*/reportes/*.pdf

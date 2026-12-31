@@ -1,22 +1,24 @@
-# Módulo XI · Grandes modelos de lenguaje
+# Módulo 11 · Grandes modelos de lenguaje
 
-**Duración:** 10 horas
+Los grandes modelos de lenguaje son decodificadores Transformer entrenados a escala. El módulo explica cómo generan texto token por token, cómo se decodifica esa salida y en qué se distingue un modelo base de un asistente. Después se usan modelos por API y en ejecución local para analizar documentos, la base del proyecto integrador.
 
-## Unidad de competencia
+## Objetivos de aprendizaje
 
-> Dominar la arquitectura GPT en sus diferentes versiones (GPT-1, GPT-2, GPT-3), aplicar ChatGPT, comprender y utilizar PaLM y LlaMA, y conocer otros grandes modelos de lenguaje.
->
-> — Plan de estudios oficial, CIC-IPN
+Al terminar este módulo, usted podrá:
 
-## Contenido temático
+- explicar cómo genera texto un LLM, elegir una estrategia de decodificación, consumir modelos por API o localmente y diseñar un sistema RAG.
 
-1. Arquitectura GPT (1, 2 y 3)
-2. ChatGPT
-3. PaLM
-4. LLaMA
-5. Otros grandes modelos de lenguaje
+## Ruta del módulo
 
-## Síntesis conceptual
+Los notebooks están pensados para estudiarse en orden; cada uno termina con un enlace al siguiente.
+
+| # | Notebook | Contenido |
+|:---:|---|---|
+| 01 | [GPT por dentro](01_gpt_decodificacion_e_instrucciones.ipynb) | Siguiente token, decodificación e instrucciones |
+| 02 | [Análisis de una sentencia con la API de Gemini](02_api_gemini_sentencia.ipynb) | LLM por API |
+| 03 | [Análisis de una sentencia con un LLM local](03_llm_local_sentencia.ipynb) | Ollama y privacidad |
+
+## Conceptos clave
 
 ### De GPT a los asistentes conversacionales
 
@@ -39,31 +41,43 @@ Un LLM no conoce documentos privados ni posteriores a su entrenamiento, y su ven
 1. **Recuperación**: los documentos se fragmentan, se representan con *embeddings* y se indexan en una base vectorial. Ante una consulta, se recuperan los fragmentos más similares, normalmente por similitud coseno.
 2. **Generación**: el LLM responde condicionado a los fragmentos recuperados, lo que reduce las alucinaciones y permite citar las fuentes.
 
-## Prácticas resueltas
-
-| # | Notebook | Contenido |
-|:---:|---|---|
-| 01 | [Análisis de una sentencia judicial mediante la API de Gemini](01_api_gemini_sentencia.ipynb) | Extracción de texto de PDF, limpieza y análisis jurídico estructurado con Gemini |
-| 02 | [Análisis de una sentencia judicial con un LLM local](02_llm_local_sentencia.ipynb) | El mismo análisis con `llama3.1:8b` vía Ollama |
-
-El [proyecto final](../../proyectos/copiloto_juridico_rag/) extiende estas prácticas a un sistema RAG completo.
-
 ## Ejecución
 
 ```bash
 pip install -r modulos/11_grandes_modelos_de_lenguaje/requirements.txt
-ollama pull llama3.1:8b        # solo para la práctica 02
 ```
 
-- Práctica 01: requiere la variable de entorno `GOOGLE_API_KEY` (véase el [README principal](../../README.md#credenciales-de-api-módulos-xi-y-xii)).
-- Práctica 02: requiere [Ollama](https://ollama.com).
-- Ambas requieren al menos una sentencia en `datos/sentencias/` (véase [datos/FUENTES.md](../../datos/FUENTES.md)).
+- Notebook 02: requiere la variable de entorno `GOOGLE_API_KEY` (véase el [README principal](../../README.md#credenciales-de-api)).
+- Notebook 03: requiere [Ollama](https://ollama.com).
+- Los notebooks 02 y 03 requieren al menos una sentencia en `datos/sentencias/` (véase [datos/FUENTES.md](../../datos/FUENTES.md)).
 
 ## Consideraciones metodológicas
 
 - Las credenciales nunca se escriben en el código. Una llave publicada por error debe revocarse de inmediato.
 - Los documentos largos se depuran (encabezados, pies de página) y se reducen a sus secciones relevantes antes de enviarlos al modelo.
 - Las salidas del LLM deben verificarse contra el documento fuente, porque el modelo puede generar citas o fundamentos inexistentes.
+
+## Autoevaluación
+
+<details><summary>1. ¿Por qué la decodificación voraz produce texto repetitivo?</summary>
+
+Porque siempre elige el token más probable, y las secuencias que se repiten se refuerzan a sí mismas: una vez que aparece un patrón, repetirlo se vuelve lo más probable.
+</details>
+
+<details><summary>2. ¿Qué cambia entre un modelo base y uno instruccional?</summary>
+
+El instruccional recibe un ajuste supervisado con pares instrucción–respuesta y, a menudo, RLHF; aprende a responder a la instrucción en lugar de solo continuar el texto.
+</details>
+
+<details><summary>3. ¿Qué problema resuelve RAG?</summary>
+
+Permite que un LLM responda sobre documentos que no conoce, recuperando los fragmentos relevantes y dándoselos como contexto, lo que reduce las alucinaciones.
+</details>
+
+<details><summary>4. ¿Cuándo conviene un LLM local en lugar de uno por API?</summary>
+
+Cuando los datos son confidenciales, cuando se requiere control total del modelo o cuando el costo por uso sería alto; a cambio, se acepta una menor calidad o la necesidad de hardware propio.
+</details>
 
 ## Referencias
 
@@ -72,3 +86,7 @@ ollama pull llama3.1:8b        # solo para la práctica 02
 - Ouyang, L., *et al.* (2022). Training language models to follow instructions with human feedback. *Advances in Neural Information Processing Systems, 35*.
 - Touvron, H., *et al.* (2023). LLaMA: Open and efficient foundation language models. *arXiv:2302.13971*.
 - Lewis, P., *et al.* (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. *Advances in Neural Information Processing Systems, 33*, 9459–9474.
+
+---
+
+[← Módulo 10](../10_transformers/README.md) · [Índice del curso](../../README.md) · [Módulo 12 →](../12_modelos_multimodales_y_generativos/README.md)

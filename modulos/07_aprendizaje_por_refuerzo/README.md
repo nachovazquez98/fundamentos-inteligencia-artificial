@@ -1,22 +1,23 @@
-# Módulo VII · Aprendizaje por refuerzo
+# Módulo 7 · Aprendizaje por refuerzo
 
-**Duración:** 10 horas
+El aprendizaje por refuerzo cambia la pregunta: en lugar de aprender de ejemplos etiquetados, un agente aprende de las consecuencias de sus acciones. Se parte del Q-Learning tabular en un laberinto y se llega a una red convolucional que juega videojuegos de Atari, con lo que se conectan los módulos 3 y 6.
 
-## Unidad de competencia
+## Objetivos de aprendizaje
 
-> Dominar los fundamentos básicos del aprendizaje por refuerzo, aplicar el enfoque de optimización, implementar el Q-Learning y el Deep Q-Learning, y conocer las aplicaciones y el panorama actual del Aprendizaje por Refuerzo.
->
-> — Plan de estudios oficial, CIC-IPN
+Al terminar este módulo, usted podrá:
 
-## Contenido temático
+- formular un problema como proceso de decisión de Markov e implementar Q-Learning y Deep Q-Learning.
 
-1. Fundamentos básicos del aprendizaje por refuerzo
-2. Enfoque de optimización
-3. Q-Learning
-4. Deep Q-Learning
-5. Aplicaciones y panorama del aprendizaje por refuerzo
+## Ruta del módulo
 
-## Síntesis conceptual
+Los notebooks están pensados para estudiarse en orden; cada uno termina con un enlace al siguiente.
+
+| # | Notebook | Contenido |
+|:---:|---|---|
+| 01 | [Q-Learning en un laberinto](01_q_learning_laberinto.ipynb) | Generalización y recurso limitado |
+| 02 | [Deep Q-Learning en Atari](02_deep_q_learning_atari.ipynb) | *Donkey Kong* y *Ms. Pac-Man* |
+
+## Conceptos clave
 
 ### Formulación
 
@@ -39,24 +40,13 @@ Cuando el espacio de estados es demasiado grande para una tabla, como los fotogr
 - **Memoria de repetición** (*experience replay*): las transiciones se almacenan y se muestrean al azar, lo que rompe la correlación temporal.
 - **Red objetivo**: una copia de la red, actualizada con menor frecuencia, calcula el término $\max_{a'} Q(s',a')$.
 
-## Prácticas resueltas
-
-| # | Notebook | Contenido |
-|:---:|---|---|
-| 01 | [Q-Learning en un laberinto](01_q_learning_laberinto.ipynb) | Implementación tabular de Q-Learning, prueba de generalización en un laberinto distinto y restricción de energía |
-| 02 | [Deep Q-Learning en ambientes de Atari](02_deep_q_learning_atari.ipynb) | DQN convolucional con memoria de repetición en *Donkey Kong* y *Ms. Pac-Man* (Gymnasium); grabación de episodios |
-
-![Curva de aprendizaje del agente DQN](img/curva_aprendizaje_dqn.png)
-
-*Figura 1. Recompensa por episodio del agente DQN en* Donkey Kong. *La alta varianza entre episodios es característica de este método.*
-
 ## Ejecución
 
 ```bash
 pip install -r modulos/07_aprendizaje_por_refuerzo/requirements.txt
 ```
 
-La práctica 01 se ejecuta en CPU. La 02 requiere GPU y entrenamientos largos; para pruebas se recomienda reducir el número de episodios.
+El notebook 01 se ejecuta en CPU; el 02 requiere GPU y entrenamientos largos; para pruebas se recomienda reducir el número de episodios.
 
 ## Consideraciones metodológicas
 
@@ -64,9 +54,35 @@ La práctica 01 se ejecuta en CPU. La 02 requiere GPU y entrenamientos largos; p
 - El decaimiento de $\varepsilon$ debe permitir suficiente exploración antes de pasar a explotar.
 - Los resultados de referencia en Atari se obtienen con decenas de millones de pasos; los entrenamientos breves solo ilustran la tendencia.
 
+## Autoevaluación
+
+<details><summary>1. ¿Qué representa el factor de descuento γ?</summary>
+
+El peso relativo de las recompensas futuras frente a las inmediatas. Con γ cercano a 1, el agente planifica a largo plazo; con γ cercano a 0, se vuelve miope.
+</details>
+
+<details><summary>2. ¿Por qué se necesita exploración?</summary>
+
+Porque sin ella el agente solo repite las acciones que ya conoce y puede no descubrir nunca otras mejores.
+</details>
+
+<details><summary>3. ¿Para qué sirve la memoria de repetición en DQN?</summary>
+
+Para entrenar con muestras aleatorias de experiencias pasadas, lo que rompe la correlación entre transiciones consecutivas y estabiliza el aprendizaje.
+</details>
+
+<details><summary>4. ¿Por qué Q-Learning tabular no generaliza a un laberinto nuevo?</summary>
+
+Porque aprende un valor por cada par estado–acción del laberinto específico; en otro laberinto, los mismos estados tienen consecuencias distintas.
+</details>
+
 ## Referencias
 
 - Sutton, R. S., & Barto, A. G. (2018). *Reinforcement Learning: An Introduction* (2.ª ed.). MIT Press. http://incompleteideas.net/book/the-book-2nd.html
 - Watkins, C. J. C. H., & Dayan, P. (1992). Q-learning. *Machine Learning, 8*, 279–292.
 - Mnih, V., *et al.* (2015). Human-level control through deep reinforcement learning. *Nature, 518*, 529–533.
 - Towers, M., *et al.* (2024). Gymnasium: A standard interface for reinforcement learning environments. *arXiv:2407.17032*.
+
+---
+
+[← Módulo 6](../06_redes_convolucionales_y_vision/README.md) · [Índice del curso](../../README.md) · [Módulo 8 →](../08_procesamiento_de_lenguaje_natural/README.md)

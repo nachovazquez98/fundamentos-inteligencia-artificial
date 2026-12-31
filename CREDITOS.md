@@ -1,83 +1,126 @@
-# Créditos y autoría del material
+# Créditos y procedencia del material
 
-Este documento distingue entre el material del Diplomado, que pertenece a la institución y a sus instructores, y la aportación propia del autor de este repositorio. La autoría se asignó solo cuando había evidencia en el propio material: portadas, metadatos del archivo o encabezados de los notebooks. Cuando no la había, el material se atribuye de forma genérica al Diplomado.
+Este curso reúne trabajo realizado por el autor en distintos programas de formación, junto con material escrito específicamente para completar el recorrido. Este documento indica la procedencia de cada notebook y reconoce a las instituciones, los profesores y los autores en cuyo trabajo se apoya.
 
-## 1. Institución
+## 1. Autor
 
-**Diplomado en Inteligencia Artificial** (modalidad híbrida, 140 horas), edición 2025
-Departamento de Diplomados y Extensión Profesional
-Centro de Investigación en Computación, Instituto Politécnico Nacional
+**Ignacio David Vázquez Pérez.** Las soluciones, los proyectos, las guías de los módulos, el glosario y la organización del curso son de su autoría, salvo donde se indica lo contrario.
 
-Plan de estudios: [capacitacion.cic.ipn.mx](https://capacitacion.cic.ipn.mx/sysudep/Archivos/temarios/diplomado_en_inteligencia_artificial_(modalidad_hibrida)_(140_hrs).pdf). Los títulos, las unidades de competencia y los contenidos temáticos que aparecen en las guías de cada módulo se citan de este documento.
+## 2. Procedencia de cada notebook
 
-### Titulares del Diplomado
+| Módulo | Notebook | Procedencia |
+|:---:|---|---|
+| 1 | [Ejercicios de lógica de programación](modulos/01_fundamentos_de_python/01_logica_de_programacion.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 1 | [Manipulación de datos con NumPy y pandas](modulos/01_fundamentos_de_python/02_numpy_y_pandas.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 1 | [Programación orientada a objetos y visualización](modulos/01_fundamentos_de_python/03_clases_y_matplotlib.ipynb) | Elaborado para este curso |
+| 2 | [Álgebra lineal, cálculo multivariable y optimización](modulos/02_matematicas_para_ia/01_algebra_lineal_calculo_y_optimizacion.ipynb) | Elaborado para este curso |
+| 2 | [Optimización numérica: proyección poblacional](modulos/02_matematicas_para_ia/02_optimizacion_proyeccion_poblacional.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 3 | [Agentes racionales y búsqueda en espacios de estados](modulos/03_introduccion_ia_agentes_y_busqueda/01_agentes_y_busqueda.ipynb) | Elaborado para este curso |
+| 4 | [Aprendizaje supervisado y no supervisado](modulos/04_aprendizaje_de_maquina/01_aprendizaje_supervisado_y_no_supervisado.ipynb) | Elaborado para este curso |
+| 4 | [Regresión múltiple y selección de variables](modulos/04_aprendizaje_de_maquina/02_regresion_multiple_y_seleccion_de_variables.ipynb) | Proyecto propio (repositorio *multiple-regression-with-continuous-variables*) |
+| 4 | [Regresión y clasificadores con métricas de evaluación](modulos/04_aprendizaje_de_maquina/03_clasificadores_y_metricas.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 4 | [Máquinas de soporte vectorial desde cero](modulos/04_aprendizaje_de_maquina/04_svm_desde_cero.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 4 | [SVM, PCA y explicabilidad con SHAP](modulos/04_aprendizaje_de_maquina/05_svm_pca_y_shap.ipynb) | Proyecto propio (repositorio *cancer-svm-pca-shap*) |
+| 4 | [Búsqueda de hiperparámetros con *pipelines*](modulos/04_aprendizaje_de_maquina/06_busqueda_de_hiperparametros.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 5 | [Algoritmo de aprendizaje del perceptrón](modulos/05_redes_neuronales/01_perceptron_compuertas_logicas.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Perceptrón simple: OR y XOR con ruido](modulos/05_redes_neuronales/02_perceptron_or_y_xor.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 5 | [Perceptrón aplicado a la detección de sobrepeso](modulos/05_redes_neuronales/03_perceptron_sobrepeso.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Particiones de entrenamiento y prueba](modulos/05_redes_neuronales/04_particiones_de_entrenamiento.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 5 | [Adaline: descenso de gradiente estocástico y por lotes](modulos/05_redes_neuronales/05_adaline_sgd_y_bgd.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Clasificación lineal con descenso de gradiente estocástico](modulos/05_redes_neuronales/06_sgd_clasificacion.ipynb) | Aprendizaje profundo, Dr. Daniel Zaldívar Navarro (UdG) |
+| 5 | [Neurona logística para clasificación](modulos/05_redes_neuronales/07_neurona_logistica.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Perceptrón multicapa desde cero](modulos/05_redes_neuronales/08_perceptron_multicapa_desde_cero.ipynb) | Elaborado para este curso |
+| 5 | [Red neuronal multicapa](modulos/05_redes_neuronales/09_red_neuronal_multicapa.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Retropropagación en un perceptrón multicapa configurable](modulos/05_redes_neuronales/10_retropropagacion_configurable.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 5 | [Perceptrón multicapa en dos dimensiones](modulos/05_redes_neuronales/11_mlp_clasificacion_binaria_2d.ipynb) | Aprendizaje profundo, Dr. Daniel Zaldívar Navarro (UdG) |
+| 5 | [Perceptrón multicapa sobre Iris con validación cruzada](modulos/05_redes_neuronales/12_mlp_iris_y_validacion.ipynb) | Seminario de Solución de Problemas de IA II, Dr. Diego Oliva (UdG) |
+| 5 | [Red de funciones de base radial](modulos/05_redes_neuronales/13_red_de_base_radial.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 5 | [Regresión con una red neuronal en Keras](modulos/05_redes_neuronales/14_regresion_con_keras.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 6 | [Primera red profunda en TensorFlow](modulos/06_redes_convolucionales_y_vision/01_primera_red_profunda.ipynb) | Curso *Deep Learning aplicado*, Prof. Rangel |
+| 6 | [Red convolucional para MNIST](modulos/06_redes_convolucionales_y_vision/02_cnn_mnist.ipynb) | Inteligencia Artificial II, Dr. Carlos Villaseñor (UdG) |
+| 6 | [Clasificación de letras manuscritas (EMNIST)](modulos/06_redes_convolucionales_y_vision/03_emnist_letras.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 6 | [Arquitecturas, transferencia de aprendizaje y aplicaciones](modulos/06_redes_convolucionales_y_vision/04_arquitecturas_transferencia_y_aplicaciones.ipynb) | Elaborado para este curso |
+| 6 | [Perros y gatos: preparación de las imágenes](modulos/06_redes_convolucionales_y_vision/05_perros_y_gatos_preprocesamiento.ipynb) | Curso *Deep Learning aplicado*, Prof. Rangel |
+| 6 | [Perros y gatos: red convolucional](modulos/06_redes_convolucionales_y_vision/06_perros_y_gatos_cnn.ipynb) | Curso *Deep Learning aplicado*, Prof. Rangel |
+| 6 | [Transferencia de aprendizaje con TensorFlow](modulos/06_redes_convolucionales_y_vision/07_transferencia_de_aprendizaje_tensorflow.ipynb) | Aprendizaje profundo, Dr. Daniel Zaldívar Navarro (UdG) |
+| 6 | [AlexNet con transferencia de aprendizaje en PyTorch](modulos/06_redes_convolucionales_y_vision/08_alexnet_transferencia_pytorch.ipynb) | Aprendizaje profundo, Dr. Daniel Zaldívar Navarro (UdG) |
+| 6 | [Detección de vehículos con Faster R-CNN](modulos/06_redes_convolucionales_y_vision/09_deteccion_de_vehiculos_faster_rcnn.ipynb) | Aprendizaje profundo, Dr. Daniel Zaldívar Navarro (UdG) |
+| 7 | [Q-Learning en un laberinto](modulos/07_aprendizaje_por_refuerzo/01_q_learning_laberinto.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 7 | [Deep Q-Learning en Atari](modulos/07_aprendizaje_por_refuerzo/02_deep_q_learning_atari.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 8 | [Preprocesamiento y clasificación de reseñas (IMDb)](modulos/08_procesamiento_de_lenguaje_natural/01_preprocesamiento_y_clasificacion_imdb.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 8 | [Clasificación de sentimiento en tweets](modulos/08_procesamiento_de_lenguaje_natural/02_clasificacion_de_sentimiento_tweets.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 8 | [Modelos de n-gramas, word2vec y GloVe](modulos/08_procesamiento_de_lenguaje_natural/03_ngramas_word2vec_y_glove.ipynb) | Elaborado para este curso |
+| 9 | [Elman, LSTM y GRU](modulos/09_redes_recurrentes/01_elman_lstm_gru_y_modelos_de_lenguaje.ipynb) | Elaborado para este curso |
+| 9 | [Red LSTM en PyTorch para series de precios](modulos/09_redes_recurrentes/02_lstm_pytorch_acciones.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 9 | [LSTM frente a ARIMA mediante *backtesting*](modulos/09_redes_recurrentes/03_lstm_vs_arima_backtesting.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 9 | [*Pipeline* LSTM para la Bolsa Mexicana de Valores](modulos/09_redes_recurrentes/04_pipeline_lstm_bmv.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 9 | [Traducción automática con LSTM y atención](modulos/09_redes_recurrentes/05_traduccion_lstm_con_atencion.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 10 | [Los componentes del Transformer desde cero](modulos/10_transformers/01_transformer_desde_cero.ipynb) | Elaborado para este curso |
+| 10 | [BERT, Vision Transformer y Whisper](modulos/10_transformers/02_bert_vit_whisper_y_hugging_face.ipynb) | Elaborado para este curso |
+| 11 | [GPT por dentro](modulos/11_grandes_modelos_de_lenguaje/01_gpt_decodificacion_e_instrucciones.ipynb) | Elaborado para este curso |
+| 11 | [Análisis de una sentencia con la API de Gemini](modulos/11_grandes_modelos_de_lenguaje/02_api_gemini_sentencia.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 11 | [Análisis de una sentencia con un LLM local](modulos/11_grandes_modelos_de_lenguaje/03_llm_local_sentencia.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 12 | [CLIP, descripción de imágenes y GAN](modulos/12_modelos_multimodales_y_generativos/01_clip_descripcion_de_imagenes_y_gan.ipynb) | Elaborado para este curso |
+| 12 | [Generación y edición de imágenes con Gemini](modulos/12_modelos_multimodales_y_generativos/02_generacion_de_imagenes_api_gemini.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 12 | [Difusión estable en ejecución local](modulos/12_modelos_multimodales_y_generativos/03_difusion_estable_local.ipynb) | Entrega del autor · Diplomado en IA, CIC-IPN (2025) |
+| 13 | [Optimización clásica: puntos estacionarios](modulos/13_algoritmos_evolutivos/01_optimizacion_clasica.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Funciones de prueba](modulos/13_algoritmos_evolutivos/02_funciones_de_prueba.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Algoritmo genético binario](modulos/13_algoritmos_evolutivos/03_algoritmo_genetico_binario.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Algoritmo genético continuo](modulos/13_algoritmos_evolutivos/04_algoritmo_genetico_continuo.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Optimización por enjambre de partículas](modulos/13_algoritmos_evolutivos/05_enjambre_de_particulas.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Evolución diferencial](modulos/13_algoritmos_evolutivos/06_evolucion_diferencial.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 13 | [Proyecto: camino más corto con un algoritmo genético](modulos/13_algoritmos_evolutivos/07_proyecto_camino_mas_corto.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
+| 14 | [Regresión lineal simple](modulos/14_analitica_de_datos/01_regresion_lineal_simple.ipynb) | Analítica de Datos (UdG) |
+| — | [Co-piloto jurídico híbrido](proyectos/copiloto_juridico_rag/copiloto_juridico_rag.ipynb) | Proyecto final del autor · Diplomado en IA, CIC-IPN (2025) |
 
-- M. en C. Tania Gisela Alcántara Medina
-- M. en C. Fernando Javier Aguilar Canto
-- M. en C. José Alberto Torres León
+Los reportes en PDF de los módulos 3, 5, 6, 13 y 14 son del autor y se elaboraron en los cursos de la Universidad de Guadalajara indicados en la sección 3.2. Se eliminaron de ellos los datos de identificación institucional y personal.
 
-*Fuente: guía oficial "Reporte final del participante en el Diplomado en Inteligencia Artificial".*
+## 3. Instituciones y profesores
 
-## 2. Material del Diplomado con autoría identificada
+### 3.1 Diplomado en Inteligencia Artificial, CIC-IPN (2025)
 
-Ninguno de estos materiales se reproduce en el repositorio; solo se citan como referencia.
+Departamento de Diplomados y Extensión Profesional, Centro de Investigación en Computación, Instituto Politécnico Nacional. Su [plan de estudios](https://capacitacion.cic.ipn.mx/sysudep/Archivos/temarios/diplomado_en_inteligencia_artificial_(modalidad_hibrida)_(140_hrs).pdf) sirvió como referencia para organizar el curso.
 
-| Material | Módulo | Autor | Evidencia |
-|---|:---:|---|---|
-| *Apuntes de RNNs*, partes 1 y 2 | IX | José Alberto Torres León | Metadatos del PDF ("Curso Redes Avanzadas") |
-| *Word2Vectors*, proyecto del Diplomado 2025 | VIII | José Alberto Torres León | Metadatos del PDF |
-| Presentación *Transformadores* (12 de julio de 2025) | X | Fernando Aguilar Canto | Portada de la presentación |
-| *Transformers*, parte 1: corpus y tokenización (2 de septiembre de 2025) | X–XI | Alan Badillo Salas | Portada de la presentación |
-| *Transformers*, parte 2: RNN, LSTM y GRU (4 de septiembre de 2025) | X–XI | Alan Badillo Salas | Portada de la presentación |
-| Prácticas 1 a 9: tokenización simple, BPE, WordPiece, Unigram, *embeddings*, RoBERTa, n-gramas, LSTM bidireccional y *embeddings* con LSTM | X | Alan Badillo Salas | Encabezado "Profesor: Alan Badillo Salas" |
-| Sesiones de clase: *transformers*, APIs de OpenAI y Gemini, Stable Diffusion, generación y edición de imágenes | X–XII | Alan Badillo Salas | Repositorio del instructor |
-| Lineamientos *Proyecto con integración IA* | XI | Alan Badillo Salas | Repositorio del instructor |
+- **Titulares:** M. en C. Tania Gisela Alcántara Medina, M. en C. Fernando Javier Aguilar Canto y M. en C. José Alberto Torres León.
+- **Instructores con material identificado:** José Alberto Torres León (apuntes de redes recurrentes y *Word2Vectors*), Fernando Aguilar Canto (presentación *Transformadores*) y Alan Badillo Salas (presentaciones de Transformers, prácticas de tokenización y *embeddings*, y sesiones de LLMs y generación de imágenes; su material es público en [dragonnomada/ipn-cic-diplomado-ia-2025](https://github.com/dragonnomada/ipn-cic-diplomado-ia-2025)).
 
-El material de Alan Badillo Salas es público en [github.com/dragonnomada/ipn-cic-diplomado-ia-2025](https://github.com/dragonnomada/ipn-cic-diplomado-ia-2025).
+### 3.2 Universidad de Guadalajara
 
-> Las presentaciones de Alan Badillo Salas indican "Módulo 11" para Transformers, mientras que en el plan oficial ese tema es el Módulo X. Este repositorio sigue la numeración del plan oficial.
+Cursos de la Ingeniería en Computación (Centro Universitario de Ciencias Exactas e Ingenierías) en que el autor realizó las prácticas indicadas en la tabla de la sección 2:
 
-## 3. Material del Diplomado sin autoría identificada
-
-Estos materiales no indican autor en el documento ni en sus metadatos. Se atribuyen al Diplomado y tampoco se reproducen.
-
-| Material | Módulo |
-|---|:---:|
-| Notebooks de matemáticas (conjuntos, funciones, vectores, matrices, probabilidad) | II |
-| Documento *Complejidad algorítmica* | I–II |
-| Ejercicio básico de NumPy y pandas; notebook del Titanic | I, IV |
-| Presentación *Redes neuronales convolucionales: general* | VI |
-| Notebooks *Historia de las ConvNets*, CIFAR-10, *Autoencoder* y *Transferencia de aprendizaje en ConvNets* | VI |
-| Lineamientos del proyecto *AutoEncoder convolucional Simpsons* | VI |
-| Plantilla de tarea *Atari Pac-Man RL* | VII |
-| Clase de NLP (julio de 2025): preprocesamiento de texto con *Disaster Tweets* y *Ejercicio práctico: Explorando opiniones sobre películas* | VIII |
-| Notebooks *Traducción automática LSTM (Diplomado 2025)* y *Clasificación de textos con RNN* | IX |
-| Notebooks *Transformer sencillo* y *Traducción automática con Transformer* | X |
-| Guía *Reporte final del participante* | Proyecto final |
-
-**Las autoras y los autores de estos materiales pueden solicitar la atribución correspondiente mediante un *issue* en este repositorio.**
-
-## 4. Aportación propia
-
-Elaborado por **Ignacio David Vázquez Pérez**:
-
-- Las soluciones a las prácticas y tareas incluidas en `modulos/`. El encabezado de cada notebook indica el ejercicio del que proviene.
-- Las extensiones propias del Módulo IX: comparación LSTM–ARIMA con *backtesting* y *pipeline* para la Bolsa Mexicana de Valores.
-- El proyecto final *Co-piloto jurídico híbrido* y su documentación técnica.
-- El *scraper* de sentencias del STJ de Jalisco ([repositorio](https://github.com/nachovazquez98/Web-scraping-de-las-sentencias-del-Supremo-Tribunal-de-Justicia-del-Estado-de-Jalisco)).
-- Las guías de estudio de cada módulo (salvo las secciones citadas del plan oficial), el glosario y la organización del repositorio.
-- El material complementario de los módulos IV, V y X (archivos `complementario_*.ipynb`). No forma parte de las entregas del Diplomado.
-
-Algunas soluciones reutilizan fragmentos del código base que se proporcionó en clase. En esos casos el encabezado del notebook lo indica.
-
-## 5. Datos y código de terceros
-
-| Recurso | Uso |
+| Curso | Profesor |
 |---|---|
-| [Duchanoy/BolsaDeValores](https://github.com/Duchanoy/BolsaDeValores) | Series de precios de la práctica 01 del Módulo IX |
-| Sentencias, versiones públicas del [STJ de Jalisco](https://www.stjjalisco.gob.mx/) | Prácticas del Módulo XI y proyecto final |
-| IMDb, EMNIST, Tweet Sentiment Extraction, Tatoeba, Yahoo Finance, Gymnasium/ALE | Ver [datos/FUENTES.md](datos/FUENTES.md) |
+| Inteligencia Artificial I | — |
+| Inteligencia Artificial II | Dr. Carlos Villaseñor |
+| Seminario de Solución de Problemas de Inteligencia Artificial II | Dr. Diego Oliva |
+| Aprendizaje profundo | Dr. Daniel Zaldívar Navarro |
+| Seminario de Solución de Problemas de Inteligencia Artificial I (algoritmos evolutivos) | — |
+| Analítica de Datos | — |
 
-## 6. Material excluido
+Los planteamientos de los ejercicios de estos cursos se redactaron de nuevo en el encabezado de cada notebook; las presentaciones, apuntes y enunciados originales no se reproducen.
 
-No se incluyen las entregas de otros participantes del Diplomado ni ningún archivo que contenga datos personales de terceros.
+### 3.3 Otros cursos
+
+- *Deep Learning aplicado*, Prof. Rangel: notebooks 01, 05 y 06 del módulo 6; *scripts* de perceptrón y perceptrón multicapa del módulo 5, y de convolución, perros y gatos, radiografías y componentes electrónicos del módulo 6. Los *scripts* de AlexNet del módulo 6 corresponden al curso del Dr. Daniel Zaldívar Navarro.
+
+**Si es autor o autora de alguno de los materiales mencionados y desea que se corrija su atribución, puede solicitarlo mediante un *issue*.**
+
+## 4. Material de terceros
+
+| Recurso | Uso en el curso |
+|---|---|
+| Repositorio público *MachineLearning-SupportVectorMachines* | Base de `SVM.py` y `plotting.py` (módulo 4) |
+| Tutoriales de Analytics India Magazine y PyTorch sobre AlexNet y transferencia de aprendizaje | Base del notebook de AlexNet (módulo 6); enlaces en su encabezado |
+| Tutorial de DebuggerCafe sobre Faster R-CNN MobileNetV3 | Base del notebook de detección de vehículos (módulo 6) |
+| [Duchanoy/BolsaDeValores](https://github.com/Duchanoy/BolsaDeValores) | Series de precios del módulo 9 |
+| Modelos preentrenados de PyTorch y Hugging Face (ResNet, DeepLabV3, SSDLite, Depth Anything, BETO, DistilBERT, ViT, Whisper, GPT-2, Qwen2.5, CLIP, BLIP) | Módulos 6, 10, 11 y 12, bajo las licencias de sus autores |
+
+Los libros y artículos citados en las guías se usan como referencia bibliográfica y no se reproducen. Los conjuntos de datos y sus licencias se describen en [datos/FUENTES.md](datos/FUENTES.md).
+
+## 5. Material excluido
+
+No se incluyen libros, presentaciones ni notebooks de clase de los profesores, entregas de otros participantes, ni archivos con datos personales de terceros.
+
+## 6. Cómo citar
+
+> Vázquez Pérez, I. D. (2026). *Inteligencia Artificial Aplicada en Python* [Curso abierto]. GitHub. https://github.com/nachovazquez98/inteligencia-artificial-aplicada

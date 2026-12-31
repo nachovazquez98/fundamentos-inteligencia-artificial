@@ -1,0 +1,13 @@
+numpy
+scipy
+matplotlib
+tensorflow
+jupyterlab
+torch
+torchvision
+scikit-image
+transformers
+pandas
+pillow
+requests
+opencv-python

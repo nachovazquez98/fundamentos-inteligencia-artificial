@@ -10,3 +10,4 @@ torch
 transformers
 chromadb
 jupyterlab
+accelerate

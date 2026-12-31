@@ -1,22 +1,30 @@
-# Módulo IV · Aprendizaje de máquina
+# Módulo 4 · Aprendizaje de máquina
 
-**Duración:** 10 horas
+Con las herramientas y las matemáticas listas, se aborda el aprendizaje a partir de datos. El módulo recorre el flujo completo de un proyecto: partición de los datos, preprocesamiento, comparación de modelos con validación cruzada, métricas y búsqueda de hiperparámetros, desde la regresión y los vecinos más cercanos hasta las máquinas de soporte vectorial.
 
-## Unidad de competencia
+## Objetivos de aprendizaje
 
-> Comprender la importancia y las aplicaciones del Aprendizaje de Máquina, conocer los diferentes tipos de Aprendizaje de Máquina (Supervisado, No Supervisado y Por Refuerzo), dominar el flujo de trabajo en el Aprendizaje de Máquina incluyendo la colección de datos y preproceso, el entrenamiento de modelos, y la validación, prueba y medición del desempeño. Además, aplicar técnicas de Aprendizaje Supervisado como la clasificación y regresión, y técnicas de Aprendizaje No Supervisado como K-means y Hierarchical clustering.
->
-> — Plan de estudios oficial, CIC-IPN
+Al terminar este módulo, usted podrá:
 
-## Contenido temático
+- aplicar el flujo completo de aprendizaje supervisado y no supervisado, elegir métricas y evitar la fuga de información.
+- plantear y resolver una SVM, elegir su núcleo e hiperparámetros con validación cruzada, y explicar las predicciones de un modelo.
 
-1. Importancia y aplicaciones
-2. Tipos de aprendizaje de máquina: supervisado, no supervisado y por refuerzo
-3. Flujo de trabajo: colección de datos y preprocesamiento; entrenamiento de modelos; validación, prueba y medición del desempeño
-4. Aprendizaje supervisado: clasificación y regresión
-5. Aprendizaje no supervisado: K-means y agrupamiento jerárquico
+## Ruta del módulo
 
-## Síntesis conceptual
+Los notebooks están pensados para estudiarse en orden; cada uno termina con un enlace al siguiente.
+
+| # | Notebook | Contenido |
+|:---:|---|---|
+| 01 | [Aprendizaje supervisado y no supervisado](01_aprendizaje_supervisado_y_no_supervisado.ipynb) | Clasificación, regresión, K-means y agrupamiento jerárquico |
+| 02 | [Regresión múltiple y selección de variables](02_regresion_multiple_y_seleccion_de_variables.ipynb) | Selección de variables y explicación con SHAP |
+| 03 | [Regresión y clasificadores con métricas de evaluación](03_clasificadores_y_metricas.ipynb) | Seguros de automóvil y diabetes |
+| 04 | [Máquinas de soporte vectorial desde cero](04_svm_desde_cero.ipynb) | Problema dual con CVXOPT y núcleos |
+| 05 | [SVM, PCA y explicabilidad con SHAP](05_svm_pca_y_shap.ipynb) | Diagnóstico de cáncer de mama |
+| 06 | [Búsqueda de hiperparámetros con *pipelines*](06_busqueda_de_hiperparametros.ipynb) | Búsqueda en cuadrícula sobre la base *Zoo* |
+
+`SVM.py` y `plotting.py` son módulos auxiliares del notebook de SVM desde cero; los datos están en `datos/`.
+
+## Conceptos clave
 
 ### Tipos de aprendizaje
 
@@ -24,7 +32,7 @@
 |---|---|---|---|
 | Supervisado | Entradas con su respuesta correcta | Predecir la respuesta de casos nuevos | Supervivencia de pasajeros del Titanic |
 | No supervisado | Solo entradas | Descubrir estructura (grupos, dimensiones) | Segmentación de clientes con K-means |
-| Por refuerzo | Interacción con un ambiente y recompensas | Aprender una política de decisión | Agente en un laberinto (Módulo VII) |
+| Por refuerzo | Interacción con un ambiente y recompensas | Aprender una política de decisión | Agente en un laberinto (Módulo 7) |
 
 ### Flujo de trabajo
 
@@ -44,17 +52,19 @@ El objetivo no es ajustar perfectamente los datos de entrenamiento, sino **gener
 - **Clasificación**: exactitud, precisión, exhaustividad (*recall*), F1 y área bajo la curva ROC. Con clases desbalanceadas, la exactitud por sí sola es engañosa.
 - **Regresión**: error cuadrático medio (MSE), su raíz (RMSE), error absoluto medio (MAE) y $R^2$.
 
-## Prácticas resueltas
+### Máquinas de soporte vectorial
 
-*Pendiente:* solución propia del caso Titanic (véase [HOJA_DE_RUTA.md](../../HOJA_DE_RUTA.md)).
+Una SVM busca el hiperplano que separa las clases con el **máximo margen**. Con margen suave, el problema primal es
 
-## Material complementario
+$$\min_{\mathbf{w}, b, \boldsymbol\xi}\ \tfrac{1}{2}\lVert\mathbf{w}\rVert^2 + C\sum_i \xi_i \quad \text{s.a.}\quad y_i(\mathbf{w}^\top\mathbf{x}_i + b) \ge 1 - \xi_i,\ \ \xi_i \ge 0,$$
 
-| Notebook | Contenido |
-|---|---|
-| [Aprendizaje supervisado y no supervisado con scikit-learn](complementario_aprendizaje_supervisado_y_no_supervisado.ipynb) | Clasificación (regresión logística, K vecinos, árbol de decisión) con validación cruzada estratificada, matriz de confusión y curva ROC; regresión lineal, Ridge y árbol de regresión contra una referencia ingenua; K-means con codo y silueta; agrupamiento jerárquico de Ward con dendrograma; evaluación externa con el índice de Rand ajustado |
+donde $C$ controla el equilibrio entre margen y errores. Su **problema dual** depende de los datos solo a través de productos punto $\mathbf{x}_i^\top\mathbf{x}_j$. Al sustituirlos por una función núcleo $K(\mathbf{x}_i, \mathbf{x}_j)$, polinomial o gaussiana, la SVM aprende fronteras no lineales sin calcular explícitamente la transformación (*kernel trick*). El dual es un problema de programación cuadrática, que en el notebook 04 se resuelve con CVXOPT. Solo los **vectores de soporte**, con multiplicador $\alpha_i > 0$, definen la frontera.
 
-Los notebooks complementarios no forman parte de las entregas del Diplomado. Cubren contenidos del plan de estudios oficial que no tienen práctica resuelta en este repositorio. Se publican **con sus salidas**, de modo que pueden leerse en GitHub sin ejecutarlos, y solo usan datos incluidos en las bibliotecas o generados en el propio notebook.
+### Selección de modelos
+
+- Un ***pipeline*** encadena preprocesamiento y modelo, de modo que la validación cruzada ajuste cada paso solo con los datos de entrenamiento de cada partición.
+- La **búsqueda en cuadrícula** evalúa por validación cruzada todas las combinaciones de una rejilla de hiperparámetros; la búsqueda aleatoria es más eficiente cuando pocos hiperparámetros importan.
+- **SHAP** (Lundberg y Lee, 2017) atribuye a cada variable su contribución a una predicción individual con base en los valores de Shapley de la teoría de juegos.
 
 ## Ejecución
 
@@ -67,8 +77,58 @@ pip install -r modulos/04_aprendizaje_de_maquina/requirements.txt
 - **Fuga de información** (*data leakage*): los imputadores y escaladores se ajustan solo con el conjunto de entrenamiento. Usar `sklearn.pipeline.Pipeline` lo garantiza.
 - La partición debe ser estratificada cuando las clases están desbalanceadas.
 
+## Autoevaluación
+
+<details><summary>1. ¿Por qué se reserva un conjunto de prueba que no interviene en ninguna decisión?</summary>
+
+Para obtener una estimación no sesgada del desempeño en datos nuevos. Si se usa para elegir modelos o hiperparámetros, el error medido resulta optimista.
+</details>
+
+<details><summary>2. ¿Cuándo es engañosa la exactitud?</summary>
+
+Cuando las clases están desbalanceadas: predecir siempre la clase mayoritaria puede dar una exactitud alta sin detectar ningún caso de la minoritaria.
+</details>
+
+<details><summary>3. ¿Qué mide el coeficiente de silueta?</summary>
+
+Qué tan cerca está cada punto de su propio grupo en comparación con el grupo vecino más próximo; varía de −1 a 1, y los valores altos indican grupos compactos y separados.
+</details>
+
+<details><summary>4. ¿Por qué un agrupamiento puede no coincidir con las clases reales?</summary>
+
+Porque solo encuentra estructura geométrica. Si dos clases se superponen en el espacio de las variables, como *versicolor* y *virginica*, ningún algoritmo de agrupamiento las separará sin información adicional.
+</details>
+
+<details><summary>5. ¿Qué efecto tiene aumentar el hiperparámetro C de una SVM?</summary>
+
+Penaliza más los errores de clasificación en entrenamiento: el margen se estrecha y el modelo se ajusta más a los datos, lo que aumenta el riesgo de sobreajuste. Un $C$ pequeño permite más errores a cambio de un margen más amplio y mayor regularización.
+</details>
+
+<details><summary>6. ¿Por qué el problema dual permite usar núcleos?</summary>
+
+Porque en el dual los datos solo aparecen en productos punto $\mathbf{x}_i^\top\mathbf{x}_j$. Basta con reemplazarlos por $K(\mathbf{x}_i, \mathbf{x}_j) = \phi(\mathbf{x}_i)^\top\phi(\mathbf{x}_j)$ para trabajar implícitamente en un espacio de mayor dimensión, sin calcular $\phi$.
+</details>
+
+<details><summary>7. ¿Por qué el escalador debe ir dentro del pipeline durante la búsqueda de hiperparámetros?</summary>
+
+Para que en cada partición de la validación cruzada se ajuste solo con los datos de entrenamiento. Si se escala antes con todo el conjunto, la información de los datos de validación se filtra al modelo y la estimación del desempeño resulta optimista.
+</details>
+
+<details><summary>8. ¿Qué responde un valor SHAP?</summary>
+
+Cuánto contribuyó cada variable a desplazar una predicción individual respecto a la predicción promedio del modelo. Las contribuciones de todas las variables suman exactamente esa diferencia.
+</details>
+
 ## Referencias
 
 - James, G., Witten, D., Hastie, T., & Tibshirani, R. (2021). *An Introduction to Statistical Learning* (2.ª ed.). Springer. https://www.statlearning.com/
 - Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning* (2.ª ed.). Springer.
 - Pedregosa, F., *et al.* (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
+- Cortes, C., & Vapnik, V. (1995). Support-vector networks. *Machine Learning, 20*, 273–297.
+- Schölkopf, B., & Smola, A. J. (2002). *Learning with Kernels*. MIT Press.
+- Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. *NeurIPS, 30*.
+- Bergstra, J., & Bengio, Y. (2012). Random search for hyper-parameter optimization. *Journal of Machine Learning Research, 13*, 281–305.
+
+---
+
+[← Módulo 3](../03_introduccion_ia_agentes_y_busqueda/README.md) · [Índice del curso](../../README.md) · [Módulo 5 →](../05_redes_neuronales/README.md)
