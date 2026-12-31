@@ -124,4 +124,4 @@ No se incluyen libros, presentaciones ni notebooks de clase de los profesores, e
 
 ## 6. Cómo citar
 
-> Vázquez Pérez, I. D. (2026). *Inteligencia Artificial Aplicada en Python* [Curso abierto]. GitHub. https://github.com/nachovazquez98/inteligencia-artificial-aplicada
+> Vázquez Pérez, I. D. (2026). *Fundamentos de Inteligencia Artificial* [Curso abierto]. GitHub. https://github.com/nachovazquez98/fundamentos-inteligencia-artificial

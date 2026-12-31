@@ -1,4 +1,4 @@
-# Inteligencia Artificial Aplicada en Python
+# Fundamentos de Inteligencia Artificial
 
 **Un curso práctico y abierto, en español, que recorre la inteligencia artificial desde Python y las matemáticas básicas hasta los modelos de lenguaje, la visión por computadora y los modelos generativos.**
 
@@ -57,8 +57,8 @@ Los notebooks pueden abrirse en [Google Colab](https://colab.research.google.com
 Cada módulo declara sus dependencias por separado, para no instalar todo a la vez.
 
 ```bash
-git clone https://github.com/nachovazquez98/inteligencia-artificial-aplicada.git
-cd inteligencia-artificial-aplicada
+git clone https://github.com/nachovazquez98/fundamentos-inteligencia-artificial.git
+cd fundamentos-inteligencia-artificial
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r modulos/01_fundamentos_de_python/requirements.txt
@@ -87,7 +87,7 @@ os.environ["GOOGLE_API_KEY"] = userdata.get("GOOGLE_API_KEY")
 ## Estructura del repositorio
 
 ```
-inteligencia-artificial-aplicada/
+fundamentos-inteligencia-artificial/
 ├── GUIA_DE_ESTUDIO.md       por dónde empezar, rutas y calendario
 ├── modulos/
 │   └── NN_tema/
@@ -114,4 +114,4 @@ Se aceptan correcciones mediante *issues* o *pull requests*. Las mejoras previst
 
 El código se distribuye bajo licencia MIT y los textos propios bajo CC BY 4.0 ([LICENSE](LICENSE)). Estas licencias no se extienden al material de terceros referido en [CREDITOS.md](CREDITOS.md).
 
-> Vázquez Pérez, I. D. (2026). *Inteligencia Artificial Aplicada en Python* [Curso abierto]. GitHub. https://github.com/nachovazquez98/inteligencia-artificial-aplicada
+> Vázquez Pérez, I. D. (2026). *Fundamentos de Inteligencia Artificial* [Curso abierto]. GitHub. https://github.com/nachovazquez98/fundamentos-inteligencia-artificial
