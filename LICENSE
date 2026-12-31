@@ -1,0 +1,40 @@
+Este repositorio usa dos licencias:
+
+1. CÓDIGO (archivos .py y celdas de código de los notebooks): Licencia MIT
+2. TEXTOS PROPIOS (guías de estudio, glosario y documentación): Creative Commons
+   Atribución 4.0 Internacional (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/deed.es
+
+Estas licencias cubren únicamente la aportación propia del autor. No se
+extienden al material del Diplomado en Inteligencia Artificial del CIC-IPN
+(plan de estudios, presentaciones, apuntes, enunciados y notebooks de clase),
+cuya autoría corresponde a la institución y a sus instructores; los fragmentos
+del plan de estudios citados en las guías se reproducen con fines académicos
+y con su fuente (ver CREDITOS.md).
+
+Los datos que usan los notebooks conservan los términos de uso de sus fuentes
+originales (ver datos/FUENTES.md).
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Ignacio Vázquez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

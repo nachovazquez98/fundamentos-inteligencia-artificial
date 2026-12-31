@@ -1,0 +1,9 @@
+google-genai
+google-generativeai
+pillow
+requests
+torch
+diffusers
+transformers
+accelerate
+jupyterlab

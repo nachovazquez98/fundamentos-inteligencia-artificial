@@ -1,0 +1,17 @@
+# Prácticas 01 a 03 (PyTorch)
+torch
+numpy
+pandas
+matplotlib
+plotly
+scikit-learn
+statsmodels
+optuna
+yfinance
+joblib
+# Práctica 04 (TensorFlow)
+tensorflow
+nltk
+evaluate
+tqdm
+jupyterlab

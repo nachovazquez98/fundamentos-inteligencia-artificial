@@ -1,0 +1,25 @@
+# Entornos y caché
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Secretos
+.env
+
+# Datos y salidas pesadas (ver datos/FUENTES.md)
+datos/sentencias/
+*.mat
+*.csv
+*.pdf
+*.npy
+*.parquet
+*.keras
+*.h5
+*.pt
+*.pkl
+*.joblib
+chroma_db/
+videos*/
+production_artifacts*/
+model_artifacts/

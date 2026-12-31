@@ -1,0 +1,12 @@
+google-generativeai
+PyPDF2
+requests
+numpy
+pandas
+pyarrow
+scikit-learn
+spacy
+torch
+transformers
+chromadb
+jupyterlab

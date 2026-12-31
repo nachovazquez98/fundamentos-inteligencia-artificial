@@ -1,0 +1,9 @@
+numpy
+pandas
+tensorflow
+keras-nlp
+tensorflow-datasets
+tokenizers
+sentencepiece
+transformers
+jupyterlab

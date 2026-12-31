@@ -1,0 +1,7 @@
+numpy
+matplotlib
+tensorflow
+gymnasium[atari]
+ale-py
+shimmy
+jupyterlab
