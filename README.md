@@ -2,7 +2,7 @@
 
 **Un curso práctico y abierto, en español, que recorre la inteligencia artificial desde Python y las matemáticas básicas hasta los modelos de lenguaje, la visión por computadora y los modelos generativos.**
 
-El curso está organizado en 14 módulos. Cada módulo tiene:
+El curso está organizado en 13 módulos. Cada módulo tiene:
 
 - **una guía** con objetivos, ruta de estudio, conceptos clave, autoevaluación y referencias;
 - **una serie de notebooks** en orden de estudio, cada uno con su objetivo, sus datos y enlaces al notebook anterior y al siguiente.
@@ -18,40 +18,39 @@ Antes de empezar, conviene leer la [**guía de estudio**](GUIA_DE_ESTUDIO.md), q
 | Módulo | Tema | Notebooks | Horas estimadas |
 |:---:|---|:---:|:---:|
 | 1 | [Fundamentos de Python](modulos/01_fundamentos_de_python/) | 3 | 6 |
-| 2 | [Matemáticas para la inteligencia artificial](modulos/02_matematicas_para_ia/) | 2 | 8 |
-| 3 | [Introducción a la IA: agentes y búsqueda](modulos/03_introduccion_ia_agentes_y_busqueda/) | 1 | 5 |
-| 4 | [Aprendizaje de máquina](modulos/04_aprendizaje_de_maquina/) | 6 | 12 |
-| 5 | [Redes neuronales: del perceptrón al perceptrón multicapa](modulos/05_redes_neuronales/) | 14 | 16 |
-| 6 | [Redes convolucionales y visión por computadora](modulos/06_redes_convolucionales_y_vision/) | 9 | 16 |
-| 7 | [Aprendizaje por refuerzo](modulos/07_aprendizaje_por_refuerzo/) | 2 | 8 |
-| 8 | [Procesamiento de lenguaje natural](modulos/08_procesamiento_de_lenguaje_natural/) | 3 | 8 |
-| 9 | [Redes neuronales recurrentes](modulos/09_redes_recurrentes/) | 5 | 12 |
-| 10 | [Transformers](modulos/10_transformers/) | 2 | 10 |
-| 11 | [Grandes modelos de lenguaje](modulos/11_grandes_modelos_de_lenguaje/) | 3 | 8 |
-| 12 | [Modelos multimodales y generativos](modulos/12_modelos_multimodales_y_generativos/) | 3 | 8 |
-| 13 | [Algoritmos evolutivos y optimización](modulos/13_algoritmos_evolutivos/) | 7 | 10 |
-| 14 | [Analítica de datos](modulos/14_analitica_de_datos/) | 1 | 6 |
-| | **Total** | **61** | **≈ 133** |
+| 2 | [Matemáticas para la inteligencia artificial](modulos/02_matematicas_para_ia/) | 3 | 9 |
+| 3 | [Datos y estadística](modulos/03_datos_y_estadistica/) | 2 | 8 |
+| 4 | [IA clásica: agentes, búsqueda y algoritmos evolutivos](modulos/04_ia_clasica_busqueda_y_evolutivos/) | 7 | 14 |
+| 5 | [Aprendizaje de máquina](modulos/05_aprendizaje_de_maquina/) | 7 | 13 |
+| 6 | [Redes neuronales: del perceptrón al perceptrón multicapa](modulos/06_redes_neuronales/) | 10 + 5 opcionales | 14 |
+| 7 | [Redes convolucionales y visión por computadora](modulos/07_redes_convolucionales_y_vision/) | 8 | 15 |
+| 8 | [Aprendizaje por refuerzo](modulos/08_aprendizaje_por_refuerzo/) | 2 | 8 |
+| 9 | [Procesamiento de lenguaje natural](modulos/09_procesamiento_de_lenguaje_natural/) | 3 | 8 |
+| 10 | [Redes neuronales recurrentes](modulos/10_redes_recurrentes/) | 5 | 12 |
+| 11 | [Transformers](modulos/11_transformers/) | 2 | 10 |
+| 12 | [Grandes modelos de lenguaje](modulos/12_grandes_modelos_de_lenguaje/) | 3 | 8 |
+| 13 | [Modelos multimodales y generativos](modulos/13_modelos_multimodales_y_generativos/) | 3 | 8 |
+| | **Total** | **58 + 5 opcionales** | **≈ 133** |
 
 ```mermaid
 flowchart LR
-    M1[1 Python] --> M2[2 Matemáticas] --> M3[3 Agentes y búsqueda] --> M4[4 Aprendizaje de máquina]
-    M4 --> M5[5 Redes neuronales] --> M6[6 Visión]
-    M5 --> M8[8 Lenguaje natural] --> M9[9 Recurrentes] --> M10[10 Transformers]
-    M10 --> M11[11 LLMs]
-    M10 --> M12[12 Multimodales]
-    M6 --> M7[7 Refuerzo]
-    M6 --> M12
-    M3 --> M7
-    M2 --> M13[13 Evolutivos]
-    M4 --> M14[14 Analítica de datos]
+    M1[1 Python] --> M2[2 Matemáticas] --> M3[3 Datos y estadística] --> M5[5 Aprendizaje de máquina]
+    M2 --> M4[4 IA clásica y evolutivos]
+    M4 --> M5
+    M5 --> M6[6 Redes neuronales] --> M7[7 Visión]
+    M6 --> M9[9 Lenguaje natural] --> M10[10 Recurrentes] --> M11[11 Transformers]
+    M11 --> M12[12 LLMs]
+    M11 --> M13[13 Multimodales]
+    M7 --> M8[8 Refuerzo]
+    M4 --> M8
+    M7 --> M13
 ```
 
 ## Uso
 
 ### Google Colab
 
-Los notebooks pueden abrirse en [Google Colab](https://colab.research.google.com/) desde *Archivo → Abrir cuaderno → GitHub*. Para los módulos 6, 7, 9, 10, 11 y 12 se recomienda activar un entorno con GPU.
+Los notebooks pueden abrirse en [Google Colab](https://colab.research.google.com/) desde *Archivo → Abrir cuaderno → GitHub*. Para los módulos 7, 8, 10, 11, 12 y 13 se recomienda activar un entorno con GPU.
 
 ### Ejecución local
 
@@ -70,7 +69,7 @@ Probado con Python 3.12. Los notebooks que usan modelos preentrenados los descar
 
 ### Credenciales de API
 
-Algunos notebooks de los módulos 11 y 12 usan la API de Google Gemini. La llave se obtiene en [Google AI Studio](https://aistudio.google.com/apikey) y se lee desde una variable de entorno; **nunca debe escribirse en el código**.
+Algunos notebooks de los módulos 12 y 13 usan la API de Google Gemini. La llave se obtiene en [Google AI Studio](https://aistudio.google.com/apikey) y se lee desde una variable de entorno; **nunca debe escribirse en el código**.
 
 ```bash
 export GOOGLE_API_KEY="..."          # Linux / macOS
@@ -94,6 +93,7 @@ inteligencia-artificial-aplicada/
 │   └── NN_tema/
 │       ├── README.md        guía del módulo: objetivos, ruta, conceptos y autoevaluación
 │       ├── NN_*.ipynb       notebooks en orden de estudio
+│       ├── ejercicio_*.ipynb ejercicios opcionales (módulo 6)
 │       ├── requirements.txt dependencias del módulo
 │       └── datos/ reportes/ scripts/   (cuando aplica)
 ├── datos/FUENTES.md         origen, licencia y descarga de cada conjunto de datos

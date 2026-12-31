@@ -1,12 +1,12 @@
 # Hoja de ruta
 
-El recorrido de los 14 módulos está completo. Estas son las mejoras previstas:
+El recorrido de los 13 módulos está completo. Estas son las mejoras previstas:
 
 - [ ] Ejecutar en un entorno limpio los notebooks que se publican sin salidas y verificar que se reproducen.
 - [ ] Agregar al inicio de cada notebook un enlace para abrirlo directamente en Colab.
 - [ ] Revisar periódicamente que los identificadores de los modelos de la API de Gemini sigan vigentes.
-- [ ] Ampliar el módulo 3 con una implementación del mundo de la aspiradora y del rompecabezas de 8 piezas (véanse sus ejercicios propuestos).
-- [ ] Ampliar el módulo 14 con notebooks de análisis exploratorio y de un tablero interactivo.
+- [ ] Ampliar el módulo 4 con una implementación del mundo de la aspiradora y del rompecabezas de 8 piezas (véanse sus ejercicios propuestos).
+- [ ] Ampliar el módulo 3 con un notebook de tablero interactivo.
 
 ## Lineamientos para contribuir
 

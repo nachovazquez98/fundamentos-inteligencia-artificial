@@ -1,6 +1,6 @@
 # Módulo 2 · Matemáticas para la inteligencia artificial
 
-Casi todo el aprendizaje automático se reduce a representar datos como matrices y a minimizar una función de error. Este módulo reúne el álgebra lineal, el cálculo multivariable y la optimización numérica que se usan en el resto del curso, y los aplica a un problema real de ajuste de curvas.
+Casi todo el aprendizaje automático se reduce a representar datos como matrices y a minimizar una función de error. Este módulo reúne el álgebra lineal, el cálculo multivariable y la optimización, tanto analítica como numérica, que se usan en el resto del curso, y los aplica a un problema real de ajuste de curvas.
 
 ## Objetivos de aprendizaje
 
@@ -15,7 +15,8 @@ Los notebooks están pensados para estudiarse en orden; cada uno termina con un 
 | # | Notebook | Contenido |
 |:---:|---|---|
 | 01 | [Álgebra lineal, cálculo multivariable y optimización](01_algebra_lineal_calculo_y_optimizacion.ipynb) | Notación sigma, matrices, eigenvalores, gradiente, hessiana y cuatro optimizadores |
-| 02 | [Optimización numérica: proyección poblacional](02_optimizacion_proyeccion_poblacional.ipynb) | Ajuste de un modelo logístico por descenso de gradiente |
+| 02 | [Optimización clásica: puntos estacionarios](02_optimizacion_clasica.ipynb) | Máximos y mínimos analíticos con SymPy |
+| 03 | [Optimización numérica: proyección poblacional](03_optimizacion_proyeccion_poblacional.ipynb) | Ajuste de un modelo logístico por descenso de gradiente |
 
 ## Conceptos clave
 
@@ -29,7 +30,7 @@ $$\theta_{t+1} = \theta_t - \eta \, \nabla L(\theta_t),$$
 
 donde $\eta$ es la tasa de aprendizaje. Si $\eta$ es demasiado grande, el método diverge; si es demasiado pequeña, converge con lentitud.
 
-Este mismo esquema, aplicado a millones de parámetros y con gradientes calculados por retropropagación, es el que entrena las redes de los módulos 5 a 12.
+Este mismo esquema, aplicado a millones de parámetros y con gradientes calculados por retropropagación, es el que entrena las redes de los módulos 6 a 13.
 
 ## Ejecución
 
@@ -73,4 +74,4 @@ Porque requiere calcular e invertir la hessiana, de tamaño $n \times n$ en el n
 
 ---
 
-[← Módulo 1](../01_fundamentos_de_python/README.md) · [Índice del curso](../../README.md) · [Módulo 3 →](../03_introduccion_ia_agentes_y_busqueda/README.md)
+[← Módulo 1](../01_fundamentos_de_python/README.md) · [Índice del curso](../../README.md) · [Módulo 4 →](../03_datos_y_estadistica/README.md)

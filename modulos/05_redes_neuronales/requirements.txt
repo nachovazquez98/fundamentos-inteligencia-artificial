@@ -1,7 +1,0 @@
-numpy
-matplotlib
-scikit-learn
-jupyterlab
-pandas
-seaborn
-tensorflow

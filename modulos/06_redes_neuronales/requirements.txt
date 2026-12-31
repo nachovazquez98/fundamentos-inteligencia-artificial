@@ -1,0 +1,15 @@
+numpy
+matplotlib
+scikit-learn
+jupyterlab
+pandas
+seaborn
+tensorflow
+scipy
+torch
+torchvision
+scikit-image
+transformers
+pillow
+requests
+opencv-python
