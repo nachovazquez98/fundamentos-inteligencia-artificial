@@ -23,3 +23,6 @@ chroma_db/
 videos*/
 production_artifacts*/
 model_artifacts/
+
+# Descargas en tiempo de ejecución de los notebooks complementarios
+datos/descargas/
