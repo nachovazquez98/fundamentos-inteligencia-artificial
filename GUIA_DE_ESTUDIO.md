@@ -23,7 +23,7 @@ Para los módulos 6 a 12 se recomienda una GPU, propia o en Google Colab.
 
 ## 3. Rutas de estudio
 
-### Ruta completa (≈ 143 horas, 16 semanas a 9 horas por semana)
+### Ruta completa (≈ 133 horas, 15 semanas a 9 horas por semana)
 
 | Semana | Módulos | Actividad principal |
 |:---:|---|---|
@@ -39,7 +39,6 @@ Para los módulos 6 a 12 se recomienda una GPU, propia o en Google Colab.
 | 13 | 10 | Transformers |
 | 14 | 11 y 12 | Modelos de lenguaje, multimodales y generativos |
 | 15 | 13 (notebooks 04 a 07) y 14 | Algoritmos evolutivos y analítica de datos |
-| 16 | Proyecto integrador | Co-piloto jurídico con RAG |
 
 ### Rutas cortas
 
@@ -47,7 +46,7 @@ Para los módulos 6 a 12 se recomienda una GPU, propia o en Google Colab.
 |---|---|:---:|
 | **Fundamentos de aprendizaje automático** | 1, 2, 4, 5 | ≈ 42 |
 | **Visión por computadora** | 1, 2, 4, 5, 6 | ≈ 58 |
-| **Modelos de lenguaje y RAG** | 1, 4, 5, 8, 9, 10, 11 y proyecto integrador | ≈ 72 |
+| **Modelos de lenguaje y RAG** | 1, 4, 5, 8, 9, 10, 11 | ≈ 62 |
 | **Optimización** | 2, 3, 13 | ≈ 23 |
 
 ## 4. Cuándo hacer cada práctica
@@ -55,7 +54,6 @@ Para los módulos 6 a 12 se recomienda una GPU, propia o en Google Colab.
 - **Cada notebook es una práctica.** Termínelo antes de pasar al siguiente: los módulos posteriores reutilizan funciones y conceptos de los anteriores.
 - **Notebooks "desde cero".** Los módulos 5 (perceptrón multicapa) y 10 (Transformer) implementan los algoritmos con NumPy antes de usar las bibliotecas. No los omita: son los que explican qué ocurre dentro de las herramientas.
 - **Notebooks con GPU.** Los de entrenamiento largo (Deep Q-Learning en el módulo 7, LSTM de mercado en el módulo 9 y difusión estable en el módulo 12) pueden ejecutarse primero con menos épocas o episodios.
-- **Proyecto integrador.** Abórdelo al terminar el módulo 11, cuando ya domine el preprocesamiento de texto, los *embeddings* y el uso de LLMs.
 
 ## 5. Cómo comprobar el avance
 

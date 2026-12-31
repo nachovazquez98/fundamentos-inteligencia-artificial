@@ -1,6 +1,6 @@
 # Módulo 11 · Grandes modelos de lenguaje
 
-Los grandes modelos de lenguaje son decodificadores Transformer entrenados a escala. El módulo explica cómo generan texto token por token, cómo se decodifica esa salida y en qué se distingue un modelo base de un asistente. Después se usan modelos por API y en ejecución local para analizar documentos, la base del proyecto integrador.
+Los grandes modelos de lenguaje son decodificadores Transformer entrenados a escala. El módulo explica cómo generan texto token por token, cómo se decodifica esa salida y en qué se distingue un modelo base de un asistente. Después se usan modelos por API y en ejecución local para analizar documentos.
 
 ## Objetivos de aprendizaje
 

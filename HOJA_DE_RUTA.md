@@ -1,6 +1,6 @@
 # Hoja de ruta
 
-El recorrido de los 14 módulos y el proyecto integrador está completo. Estas son las mejoras previstas:
+El recorrido de los 14 módulos está completo. Estas son las mejoras previstas:
 
 - [ ] Ejecutar en un entorno limpio los notebooks que se publican sin salidas y verificar que se reproducen.
 - [ ] Agregar al inicio de cada notebook un enlace para abrirlo directamente en Colab.

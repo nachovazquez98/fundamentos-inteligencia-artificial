@@ -2,7 +2,7 @@
 
 **Un curso práctico y abierto, en español, que recorre la inteligencia artificial desde Python y las matemáticas básicas hasta los modelos de lenguaje, la visión por computadora y los modelos generativos.**
 
-El curso está organizado en 14 módulos y un proyecto integrador. Cada módulo tiene:
+El curso está organizado en 14 módulos. Cada módulo tiene:
 
 - **una guía** con objetivos, ruta de estudio, conceptos clave, autoevaluación y referencias;
 - **una serie de notebooks** en orden de estudio, cada uno con su objetivo, sus datos y enlaces al notebook anterior y al siguiente.
@@ -31,15 +31,14 @@ Antes de empezar, conviene leer la [**guía de estudio**](GUIA_DE_ESTUDIO.md), q
 | 12 | [Modelos multimodales y generativos](modulos/12_modelos_multimodales_y_generativos/) | 3 | 8 |
 | 13 | [Algoritmos evolutivos y optimización](modulos/13_algoritmos_evolutivos/) | 7 | 10 |
 | 14 | [Analítica de datos](modulos/14_analitica_de_datos/) | 1 | 6 |
-| — | [Proyecto integrador: co-piloto jurídico con RAG](proyectos/copiloto_juridico_rag/) | 1 | 10 |
-| | **Total** | **62** | **≈ 143** |
+| | **Total** | **61** | **≈ 133** |
 
 ```mermaid
 flowchart LR
     M1[1 Python] --> M2[2 Matemáticas] --> M3[3 Agentes y búsqueda] --> M4[4 Aprendizaje de máquina]
     M4 --> M5[5 Redes neuronales] --> M6[6 Visión]
     M5 --> M8[8 Lenguaje natural] --> M9[9 Recurrentes] --> M10[10 Transformers]
-    M10 --> M11[11 LLMs] --> P[Proyecto integrador]
+    M10 --> M11[11 LLMs]
     M10 --> M12[12 Multimodales]
     M6 --> M7[7 Refuerzo]
     M6 --> M12
@@ -47,10 +46,6 @@ flowchart LR
     M2 --> M13[13 Evolutivos]
     M4 --> M14[14 Analítica de datos]
 ```
-
-## Proyecto integrador
-
-[**Co-piloto jurídico híbrido**](proyectos/copiloto_juridico_rag/): un sistema de generación aumentada por recuperación (RAG) que indexa sentencias públicas, recupera el precedente más similar a una consulta y genera un análisis estructurado con un modelo de lenguaje ejecutado localmente. Integra los módulos 8, 10 y 11.
 
 ## Uso
 
@@ -101,7 +96,6 @@ inteligencia-artificial-aplicada/
 │       ├── NN_*.ipynb       notebooks en orden de estudio
 │       ├── requirements.txt dependencias del módulo
 │       └── datos/ reportes/ scripts/   (cuando aplica)
-├── proyectos/               proyecto integrador
 ├── datos/FUENTES.md         origen, licencia y descarga de cada conjunto de datos
 ├── GLOSARIO.md              términos técnicos
 ├── HOJA_DE_RUTA.md          mejoras previstas

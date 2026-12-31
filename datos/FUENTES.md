@@ -10,7 +10,7 @@ Los conjuntos de datos no se incluyen en el repositorio por su tamaño y por sus
 | Precios de acciones (CSV) | 9 | Automático: el notebook 01 clona [Duchanoy/BolsaDeValores](https://github.com/Duchanoy/BolsaDeValores) | Ver el repositorio |
 | Precios de acciones (Yahoo Finance) | 9 | Automático con `yfinance` | [Términos de Yahoo](https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html), uso personal |
 | Pares de frases inglés–español | 9 | Automático: `keras.utils.get_file(".../spa-eng.zip")` | [Tatoeba / ManyThings](https://www.manythings.org/anki/), CC BY 2.0 |
-| Sentencias del STJ de Jalisco | 11, proyecto integrador | Con el [*scraper*](https://github.com/nachovazquez98/Web-scraping-de-las-sentencias-del-Supremo-Tribunal-de-Justicia-del-Estado-de-Jalisco); guardarlas en `datos/sentencias/` | Versiones públicas del [STJ Jalisco](https://www.stjjalisco.gob.mx/) |
+| Sentencias del STJ de Jalisco | 11 | Con el [*scraper*](https://github.com/nachovazquez98/Web-scraping-de-las-sentencias-del-Supremo-Tribunal-de-Justicia-del-Estado-de-Jalisco); guardarlas en `datos/sentencias/` | Versiones públicas del [STJ Jalisco](https://www.stjjalisco.gob.mx/) |
 | Juegos de Atari | 7 | Automático: `pip install "gymnasium[atari]"` | Licencias de las ROMs incluidas en `ale-py` |
 
 | CIFAR-10 | 6 | Automático con `torchvision` | Krizhevsky (2009), uso académico |

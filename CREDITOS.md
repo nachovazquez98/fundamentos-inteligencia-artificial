@@ -71,7 +71,6 @@ Este curso reúne trabajo realizado por el autor en distintos programas de forma
 | 13 | [Evolución diferencial](modulos/13_algoritmos_evolutivos/06_evolucion_diferencial.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
 | 13 | [Proyecto: camino más corto con un algoritmo genético](modulos/13_algoritmos_evolutivos/07_proyecto_camino_mas_corto.ipynb) | Seminario de Solución de Problemas de IA I: algoritmos evolutivos (UdG) |
 | 14 | [Regresión lineal simple](modulos/14_analitica_de_datos/01_regresion_lineal_simple.ipynb) | Analítica de Datos (UdG) |
-| — | [Co-piloto jurídico híbrido](proyectos/copiloto_juridico_rag/copiloto_juridico_rag.ipynb) | Proyecto final del autor · Diplomado en IA, CIC-IPN (2025) |
 
 Los reportes en PDF de los módulos 3, 5, 6, 13 y 14 son del autor y se elaboraron en los cursos de la Universidad de Guadalajara indicados en la sección 3.2. Se eliminaron de ellos los datos de identificación institucional y personal.
 

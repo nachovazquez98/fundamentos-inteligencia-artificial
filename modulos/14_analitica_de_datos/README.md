@@ -93,4 +93,4 @@ El origen y la fecha de obtención de los datos, todas las transformaciones apli
 
 ---
 
-[← Módulo 3](../13_algoritmos_evolutivos/README.md) · [Índice del curso](../../README.md) · [Proyecto integrador →](../../proyectos/copiloto_juridico_rag/README.md)
+[← Módulo 3](../13_algoritmos_evolutivos/README.md) · [Índice del curso](../../README.md) · [Inicio del curso →](../../README.md)
