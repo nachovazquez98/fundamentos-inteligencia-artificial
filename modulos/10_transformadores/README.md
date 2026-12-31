@@ -44,7 +44,15 @@ Frente a las redes recurrentes, el cálculo se paraleliza por completo y relacio
 
 ## Prácticas resueltas
 
-*Pendientes:* tokenización comparada (BPE, WordPiece, Unigram), construcción manual de la entrada del Transformer, Transformer para clasificación de texto y traducción con Transformer (véase [HOJA_DE_RUTA.md](../../HOJA_DE_RUTA.md)).
+*Pendientes:* Transformer entrenado para clasificación de texto, traducción con Transformer y ajuste fino de BERT (véase [HOJA_DE_RUTA.md](../../HOJA_DE_RUTA.md)).
+
+## Material complementario
+
+| Notebook | Contenido |
+|---|---|
+| [Los componentes del Transformer desde cero](complementario_transformer_desde_cero.ipynb) | Tokenización BPE; codificación posicional sinusoidal; atención escalada por producto punto y justificación del factor $1/\sqrt{d_k}$; máscara causal; atención multicabeza; bloque codificador con conexiones residuales y normalización de capa; conteo de parámetros; equivariancia a permutaciones. Implementado solo con NumPy |
+
+Los notebooks complementarios no forman parte de las entregas del Diplomado. Cubren contenidos del plan de estudios oficial que no tienen práctica resuelta en este repositorio. Se publican **con sus salidas**, de modo que pueden leerse en GitHub sin ejecutarlos, y solo usan datos incluidos en las bibliotecas o generados en el propio notebook.
 
 Las prácticas de clase del instructor Alan Badillo Salas son públicas en [dragonnomada/ipn-cic-diplomado-ia-2025](https://github.com/dragonnomada/ipn-cic-diplomado-ia-2025).
 

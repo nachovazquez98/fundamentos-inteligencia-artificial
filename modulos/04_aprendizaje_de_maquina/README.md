@@ -48,6 +48,14 @@ El objetivo no es ajustar perfectamente los datos de entrenamiento, sino **gener
 
 *Pendiente:* solución propia del caso Titanic (véase [HOJA_DE_RUTA.md](../../HOJA_DE_RUTA.md)).
 
+## Material complementario
+
+| Notebook | Contenido |
+|---|---|
+| [Aprendizaje supervisado y no supervisado con scikit-learn](complementario_aprendizaje_supervisado_y_no_supervisado.ipynb) | Clasificación (regresión logística, K vecinos, árbol de decisión) con validación cruzada estratificada, matriz de confusión y curva ROC; regresión lineal, Ridge y árbol de regresión contra una referencia ingenua; K-means con codo y silueta; agrupamiento jerárquico de Ward con dendrograma; evaluación externa con el índice de Rand ajustado |
+
+Los notebooks complementarios no forman parte de las entregas del Diplomado. Cubren contenidos del plan de estudios oficial que no tienen práctica resuelta en este repositorio. Se publican **con sus salidas**, de modo que pueden leerse en GitHub sin ejecutarlos, y solo usan datos incluidos en las bibliotecas o generados en el propio notebook.
+
 ## Ejecución
 
 ```bash

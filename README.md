@@ -15,23 +15,23 @@ Este repositorio organiza, conforme al plan de estudios oficial del Diplomado, l
 
 Duración total: 140 horas. Estructura tomada del [plan de estudios oficial del CIC-IPN](https://capacitacion.cic.ipn.mx/sysudep/Archivos/temarios/diplomado_en_inteligencia_artificial_(modalidad_hibrida)_(140_hrs).pdf).
 
-| Módulo | Título | Horas | Prácticas resueltas |
-|:---:|---|:---:|:---:|
-| I | [Temas de Python](modulos/01_python/) | 10 | 2 |
-| II | [Temas esenciales de matemáticas](modulos/02_matematicas/) | 10 | 1 |
-| III | [Introducción a la inteligencia artificial](modulos/03_introduccion_ia/) | 5 | — |
-| IV | [Aprendizaje de máquina](modulos/04_aprendizaje_de_maquina/) | 10 | — |
-| V | [Introducción a las redes neuronales artificiales](modulos/05_redes_neuronales/) | 5 | — |
-| VI | [Redes neuronales convolucionales](modulos/06_redes_convolucionales/) | 20 | 1 |
-| VII | [Aprendizaje por refuerzo](modulos/07_aprendizaje_por_refuerzo/) | 10 | 2 |
-| VIII | [Introducción al procesamiento de lenguaje natural](modulos/08_procesamiento_lenguaje_natural/) | 10 | 2 |
-| IX | [Redes neuronales recurrentes](modulos/09_redes_recurrentes/) | 20 | 4 |
-| X | [Transformadores](modulos/10_transformadores/) | 20 | — |
-| XI | [Grandes modelos de lenguaje](modulos/11_grandes_modelos_de_lenguaje/) | 10 | 2 |
-| XII | [Arquitecturas multimodales](modulos/12_arquitecturas_multimodales/) | 10 | 2 |
-| — | [Proyecto final: co-piloto jurídico con RAG](proyectos/copiloto_juridico_rag/) | — | 1 |
+| Módulo | Título | Horas | Prácticas resueltas | Material complementario |
+|:---:|---|:---:|:---:|:---:|
+| I | [Temas de Python](modulos/01_python/) | 10 | 2 | — |
+| II | [Temas esenciales de matemáticas](modulos/02_matematicas/) | 10 | 1 | — |
+| III | [Introducción a la inteligencia artificial](modulos/03_introduccion_ia/) | 5 | — | — |
+| IV | [Aprendizaje de máquina](modulos/04_aprendizaje_de_maquina/) | 10 | 0 | 1 |
+| V | [Introducción a las redes neuronales artificiales](modulos/05_redes_neuronales/) | 5 | 0 | 1 |
+| VI | [Redes neuronales convolucionales](modulos/06_redes_convolucionales/) | 20 | 1 | — |
+| VII | [Aprendizaje por refuerzo](modulos/07_aprendizaje_por_refuerzo/) | 10 | 2 | — |
+| VIII | [Introducción al procesamiento de lenguaje natural](modulos/08_procesamiento_lenguaje_natural/) | 10 | 2 | — |
+| IX | [Redes neuronales recurrentes](modulos/09_redes_recurrentes/) | 20 | 4 | — |
+| X | [Transformadores](modulos/10_transformadores/) | 20 | 0 | 1 |
+| XI | [Grandes modelos de lenguaje](modulos/11_grandes_modelos_de_lenguaje/) | 10 | 2 | — |
+| XII | [Arquitecturas multimodales](modulos/12_arquitecturas_multimodales/) | 10 | 2 | — |
+| — | [Proyecto final: co-piloto jurídico con RAG](proyectos/copiloto_juridico_rag/) | — | 1 | — |
 
-Los módulos sin prácticas cuentan con su guía de estudio. Las prácticas pendientes se registran en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).
+Las **prácticas resueltas** son las entregas del autor en el Diplomado. El **material complementario** cubre contenidos del plan sin práctica resuelta, no forma parte de esas entregas y se identifica como tal en cada notebook. Todos los módulos cuentan con su guía de estudio, y los pendientes se registran en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).
 
 ### Secuencia de estudio sugerida
 
@@ -68,7 +68,8 @@ inteligencia-artificial-aplicada/
 │   └── NN_modulo/
 │       ├── README.md          guía de estudio del módulo
 │       ├── requirements.txt   dependencias del módulo
-│       └── NN_*.ipynb         prácticas resueltas
+│       ├── NN_*.ipynb         prácticas resueltas
+│       └── complementario_*.ipynb  material complementario
 ├── proyectos/                 proyecto final
 ├── datos/FUENTES.md           origen, licencia y descarga de cada conjunto de datos
 ├── GLOSARIO.md                términos técnicos

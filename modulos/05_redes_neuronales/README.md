@@ -45,6 +45,20 @@ Una pasada completa por los datos de entrenamiento es una **época**.
 
 Los contenidos de este módulo se aplican en las prácticas de los módulos VI y IX.
 
+## Material complementario
+
+| Notebook | Contenido |
+|---|---|
+| [Perceptrón multicapa desde cero](complementario_perceptron_multicapa_desde_cero.ipynb) | Funciones de activación y sus derivadas; limitación del perceptrón en XOR; implementación en NumPy de la propagación hacia adelante, la retropropagación y el descenso de gradiente por mini-lotes; verificación numérica del gradiente; clasificación no lineal (*two moons*); comparación con scikit-learn; efecto de la tasa de aprendizaje |
+
+Los notebooks complementarios no forman parte de las entregas del Diplomado. Cubren contenidos del plan de estudios oficial que no tienen práctica resuelta en este repositorio. Se publican **con sus salidas**, de modo que pueden leerse en GitHub sin ejecutarlos, y solo usan datos incluidos en las bibliotecas o generados en el propio notebook.
+
+## Ejecución
+
+```bash
+pip install -r modulos/05_redes_neuronales/requirements.txt
+```
+
 ## Consideraciones metodológicas
 
 - Con activaciones sigmoides en redes profundas, el gradiente tiende a desvanecerse; por eso en capas ocultas se prefiere ReLU.

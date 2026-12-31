@@ -66,6 +66,7 @@ Elaborado por **Ignacio David Vázquez Pérez**:
 - El proyecto final *Co-piloto jurídico híbrido* y su documentación técnica.
 - El *scraper* de sentencias del STJ de Jalisco ([repositorio](https://github.com/nachovazquez98/Web-scraping-de-las-sentencias-del-Supremo-Tribunal-de-Justicia-del-Estado-de-Jalisco)).
 - Las guías de estudio de cada módulo (salvo las secciones citadas del plan oficial), el glosario y la organización del repositorio.
+- El material complementario de los módulos IV, V y X (archivos `complementario_*.ipynb`). No forma parte de las entregas del Diplomado.
 
 Algunas soluciones reutilizan fragmentos del código base que se proporcionó en clase. En esos casos el encabezado del notebook lo indica.
 
